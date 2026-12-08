@@ -1,0 +1,224 @@
+# Laird / DuPont BMI-S one-piece board-level shields — first batch
+# Outer L/W/H and FOOTPRINT callouts from datasheets/laird/*.pdf only (re-extracted 2026-12-08).
+# Convention: outer_l along X, outer_w along Y. Pad outer = body half + pad_overhang.
+# KiCad RF_Shielding footprints are a cross-check only (tests/test_laird_kicad_crosscheck.py).
+# Lifecycle: DigiKey / distributor Part Status Active (checked 2026-12-08).
+
+schema_version: 1
+vendor: Laird
+series_default: BMI-S
+kicad_3d_env: EMI_SHIELDS_3D
+
+parts:
+  - mpn: "BMI-S-101"
+    vendor: Laird
+    series: BMI-S
+    type: one_piece
+    lifecycle: active
+    lifecycle_source:
+      url: "https://www.digikey.com/en/products/detail/laird-technologies-emi/BMI-S-101/2175956"
+      note: "DigiKey Part Status Active. Checked 2026-12-08."
+    mates_with: []
+    outer_l: 13.66
+    outer_w: 12.70
+    height: 2.54
+    height_assembled: null
+    wall_t: 0.20
+    corner: notched
+    pad_style: laird_drawing
+    land_pattern: datasheet
+    vent_holes: true
+    pads:
+      source: laird_pdf
+      # datasheets/laird/BMI-S-101.pdf page 1 FOOT PRINT SCALE 3.000
+      pad_width: 1.00
+      pad_overhang: 0.40
+      # Drawing FOOTPRINT (paper): horizontal arm 3.13 along W, vertical arm 2.66 along L.
+      # Library convention L along X = rotate so corner_leg_l=2.66, corner_leg_w=3.13.
+      corner_leg_l: 2.66
+      corner_leg_w: 3.13
+      mid_segment: 3.80
+      gap: 2.20
+    source:
+      url: "https://www.laird.com/sites/default/files/bmi-s-101-sales.pdf"
+      local: "datasheets/laird/BMI-S-101.pdf"
+      rev: "SALES"
+      date: "05/07/12"
+      page: 1
+      drawing: "BMI-S-101-SALES"
+      modeled_by: "TW"
+      values:
+        outer_l: {page: 1, quote: "13.66 ±.10"}
+        outer_w: {page: 1, quote: "12.70 ±.10"}
+        height: {page: 1, quote: "2.54 ±.10"}
+        wall_t: {page: 1, quote: ".20MM 1008/1010 PRE-PLATED COLD ROLLED STEEL"}
+        land_pattern: {page: 1, quote: "FOOT PRINT SCALE 3.000; 3.80; 2X 2.20; 2X 2.66 (along L); 2X 3.13 (along W); 1.00 TYP"}
+      catalog_note: "Some catalogs list width 13.00 mm; sales drawing shows 12.70 mm."
+
+  - mpn: "BMI-S-102"
+    vendor: Laird
+    series: BMI-S
+    type: one_piece
+    lifecycle: active
+    lifecycle_source:
+      url: "https://www.laird.com/products/custom-precision-metal-stamping-emi-non-emi/board-level-shields/one-piece-board-level-shields"
+      note: "Listed on Laird one-piece page; distributor Active. Checked 2026-12-08."
+    mates_with: []
+    envelope_peers: ["36103166S"]
+    envelope_peers_note: "Same outer L×W×H as Würth 36103166S Outer 16.5; independently on this PDF"
+    outer_l: 16.50
+    outer_w: 16.50
+    height: 3.60
+    height_assembled: null
+    wall_t: 0.20
+    corner: notched
+    pad_style: laird_drawing
+    land_pattern: datasheet
+    vent_holes: true
+    pads:
+      source: laird_pdf
+      # datasheets/laird/BMI-S-102.pdf page 1 FOOTPRINT SCALE 2.000
+      # pad_width is NOT printed on this drawing's footprint — derived (see TODO.md)
+      pad_width: 1.00
+      pad_width_derived: true
+      pad_width_derived_reason: "BMI-S-102.pdf FOOTPRINT labels 4.55 / 3.80 / 2.20 TYP only; no pad-width callout. Using 1.00 mm from BMI-S-101/103/104/107 FOOTPRINT 1.00 TYP."
+      pad_overhang: 0.40
+      corner_leg: 4.55
+      mid_segment: 3.80
+      gap: 2.20
+    source:
+      url: "https://www.laird.com/sites/default/files/bmi-s-102-sales.pdf"
+      local: "datasheets/laird/BMI-S-102.pdf"
+      rev: "SALES"
+      date: "05/07/12"
+      page: 1
+      drawing: "BMI-S-102-SALES"
+      modeled_by: "TW"
+      values:
+        outer_l: {page: 1, quote: "16.50±.10"}
+        outer_w: {page: 1, quote: "16.50±.10"}
+        height: {page: 1, quote: "3.60±.10"}
+        wall_t: {page: 1, quote: ".20MM 1008/1010 PRE-PLATED COLD ROLLED STEEL"}
+        land_pattern: {page: 1, quote: "FOOTPRINT SCALE 2.000; 4.55 TYP; 3.80 TYP; 2.20 TYP"}
+
+  - mpn: "BMI-S-103"
+    vendor: Laird
+    series: BMI-S
+    type: one_piece
+    lifecycle: active
+    lifecycle_source:
+      url: "https://www.digikey.com/en/products/detail/laird-technologies-emi/BMI-S-103/2175909"
+      note: "DigiKey Part Status Active. Checked 2026-12-08."
+    mates_with: []
+    outer_l: 26.21
+    outer_w: 26.21
+    height: 5.08
+    height_assembled: null
+    wall_t: 0.20
+    corner: notched
+    pad_style: laird_drawing
+    land_pattern: datasheet
+    vent_holes: true
+    pads:
+      source: laird_pdf
+      pad_width: 1.00
+      pad_overhang: 0.40
+      corner_leg: 3.40
+      mid_segment: 3.79
+      gap: 2.21
+    source:
+      url: "https://www.laird.com/sites/default/files/bmi-s-103-sales.pdf"
+      local: "datasheets/laird/BMI-S-103.pdf"
+      rev: "SALES"
+      date: "05/07/12"
+      page: 1
+      drawing: "BMI-S-103-SALES"
+      modeled_by: "TW"
+      values:
+        outer_l: {page: 1, quote: "26.21±.10"}
+        outer_w: {page: 1, quote: "26.21±.10"}
+        height: {page: 1, quote: "5.08±.10"}
+        wall_t: {page: 1, quote: ".20MM 1008/1010 PRE-PLATED COLD ROLLED STEEL"}
+        land_pattern: {page: 1, quote: "FOOTPRINT SCALE 2.000; 3.79 TYP; 2.21 TYP; 3.40 TYP; 1.00 TYP"}
+
+  - mpn: "BMI-S-104"
+    vendor: Laird
+    series: BMI-S
+    type: one_piece
+    lifecycle: active
+    lifecycle_source:
+      url: "https://www.laird.com/products/custom-precision-metal-stamping-emi-non-emi/board-level-shields/one-piece-board-level-shields"
+      note: "Listed on Laird one-piece page; distributor Active. Checked 2026-12-08."
+    mates_with: []
+    outer_l: 32.00
+    outer_w: 32.00
+    height: 6.00
+    height_assembled: null
+    wall_t: 0.20
+    corner: notched
+    pad_style: laird_drawing
+    land_pattern: datasheet
+    vent_holes: true
+    pads:
+      source: laird_pdf
+      pad_width: 1.00
+      pad_overhang: 0.40
+      corner_leg: 3.30
+      mid_segment: 3.80
+      gap: 2.20
+    source:
+      url: "https://www.laird.com/sites/default/files/bmi-s-104-sales.pdf"
+      local: "datasheets/laird/BMI-S-104.pdf"
+      rev: "SALES"
+      date: "05/07/12"
+      page: 1
+      drawing: "BMI-S-104-SALES"
+      modeled_by: "TW"
+      values:
+        outer_l: {page: 1, quote: "32.00±.10"}
+        outer_w: {page: 1, quote: "32.00±.10"}
+        height: {page: 1, quote: "6.00±.10"}
+        wall_t: {page: 1, quote: ".20MM 1008/1010 PRE-PLATED COLD ROLLED STEEL"}
+        land_pattern: {page: 1, quote: "FOOTPRINT SCALE 1.000; 3.80 TYP; 2.20 TYP; 3.30 TYP; 1.00 TYP"}
+
+  - mpn: "BMI-S-107"
+    vendor: Laird
+    series: BMI-S
+    type: one_piece
+    lifecycle: active
+    lifecycle_source:
+      url: "https://www.laird.com/products/custom-precision-metal-stamping-emi-non-emi/board-level-shields/one-piece-board-level-shields"
+      note: "Listed on Laird one-piece page; distributor Active. Checked 2026-12-08."
+    mates_with: []
+    envelope_peers: ["36907406S"]
+    envelope_peers_note: "Same outer L×W×H as Würth 36907406S; independently on this PDF"
+    outer_l: 44.37
+    outer_w: 44.37
+    height: 9.75
+    height_assembled: null
+    wall_t: 0.20
+    corner: notched
+    pad_style: laird_drawing
+    land_pattern: datasheet
+    vent_holes: true
+    pads:
+      source: laird_pdf
+      pad_width: 1.00
+      pad_overhang: 0.40
+      corner_leg: 3.59
+      mid_segment: 4.00
+      gap: 2.00
+    source:
+      url: "https://www.laird.com/sites/default/files/bmi-s-107-sales.pdf"
+      local: "datasheets/laird/BMI-S-107.pdf"
+      rev: "SALES"
+      date: "05/08/12"
+      page: 1
+      drawing: "BMI-S-107-SALES"
+      modeled_by: "TW"
+      values:
+        outer_l: {page: 1, quote: "44.37±.10"}
+        outer_w: {page: 1, quote: "44.37±.10"}
+        height: {page: 1, quote: "9.75±.10"}
+        wall_t: {page: 1, quote: ".20MM 1008/1010 PRE-PLATED COLD ROLLED STEEL"}
+        land_pattern: {page: 1, quote: "FOOTPRINT SCALE 1.000; 4.00 TYP; 2.00 TYP; 3.59 TYP; 1.00 TYP"}

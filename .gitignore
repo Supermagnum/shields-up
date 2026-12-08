@@ -1,0 +1,27 @@
+# Vendor PDFs and STEP (not redistributed)
+datasheets/
+vendor_models/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Local / temp measurement & snapshot boards
+tests/_*
+tests/_fp_upgrade_tmp/
+tests/_tmp_*
+tests/measurement_board.kicad_pcb
+tests/measurement_board.step
+tests/measurement_drc.rpt
+tests/measurement_board.kicad_prl
+tests/snapshot_board.kicad_pcb
+tests/snapshot_board.kicad_prl
+tests/klc_*_log.txt
+tests/top_svg/
+*.kicad_prl
+
+tests/snapshots/top_svg/

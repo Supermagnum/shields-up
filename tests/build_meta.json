@@ -1,0 +1,749 @@
+{
+  "env": {
+    "timestamp": "2026-12-08T17:25:18.041493+00:00",
+    "kicad_cli": "10.0.8",
+    "cadquery": "2.8.0",
+    "kicad_library_utils": {
+      "path": "/tmp/kicad-library-utils",
+      "commit": "90b0af91eaffcd91552027c3bfd166896f78c7de",
+      "note": "upstream archived; used for klc-check scripts"
+    }
+  },
+  "built": [
+    "S1721-46R",
+    "S1711-46R",
+    "S03-10100300",
+    "S02-20150300",
+    "S02-30200250",
+    "S01-30300500",
+    "BMI-S-101",
+    "BMI-S-102",
+    "BMI-S-103",
+    "BMI-S-104",
+    "BMI-S-107",
+    "36903205S",
+    "36907406S",
+    "36103205S",
+    "36003200S",
+    "36103166S",
+    "36003160S"
+  ],
+  "skipped": [
+    {
+      "mpn": "36903305S",
+      "reason": "Land-pattern callout 17,5 on datasheets/wurth/36903305S.pdf page 1 is ambiguous: reading it as pad-ring half-extent gives outer_extent 35.0 mm (2.3 mm overhang on a 30.4 mm can). Other WE-SHC cans overhang 0.2\u20130.4 mm. Outer/height from the same PDF are clear (Outer 30,4 \u00b10,1; 3,2 \u00b10,05) but copper will not be generated until the 17,5 / 6,85 land-pattern geometry is confirmed visually against pad placement.\n"
+    }
+  ],
+  "footprints": [
+    {
+      "mpn": "S1721-46R",
+      "footprint": "Shield_Clip_Harwin_S1721-46R",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Clip_Harwin_S1721-46R.kicad_mod",
+      "outer_l": 5.25,
+      "outer_w": 1.07,
+      "height": 2.23,
+      "pad_extents": [
+        -2.795,
+        -0.51,
+        2.795,
+        0.51
+      ],
+      "pad_source": null,
+      "pad_width_derived": false,
+      "source_page": 1,
+      "source_url": "https://content.harwin.com/m/f9f98907d2413479/original/DRG-02196-Technical-Drawing-Datasheet-S1721R-pdf.pdf",
+      "models": [
+        "Harwin_S1721-46R_clip"
+      ],
+      "type": "clip"
+    },
+    {
+      "mpn": "S1711-46R",
+      "footprint": "Shield_Clip_Harwin_S1711-46R",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Clip_Harwin_S1711-46R.kicad_mod",
+      "outer_l": 8.79,
+      "outer_w": 2.28,
+      "height": 3.55,
+      "pad_extents": [
+        -4.7,
+        -1.14,
+        4.7,
+        1.14
+      ],
+      "pad_source": null,
+      "pad_width_derived": false,
+      "source_page": 1,
+      "source_url": "https://content.harwin.com/m/bfd10d4459b50ec8/original/DRG-02194-Technical-Drawing-Datasheet-S1711-46R-pdf.pdf",
+      "models": [
+        "Harwin_S1711-46R_clip"
+      ],
+      "type": "clip"
+    },
+    {
+      "mpn": "S03-10100300",
+      "footprint": "Shield_Clips_Harwin_S03-10100300_10.15x10.15mm",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Clips_Harwin_S03-10100300_10.15x10.15mm.kicad_mod",
+      "outer_l": 10.15,
+      "outer_w": 10.15,
+      "height": 3.15,
+      "pad_extents": [
+        -5.585,
+        -5.585,
+        5.585,
+        5.585
+      ],
+      "pad_source": null,
+      "pad_width_derived": false,
+      "source_page": 1,
+      "source_url": "https://content.harwin.com/asset/9d2105d8-3f3b-4215-9142-f06c96f06c62/DRG-03105-Technical-Drawing-Datasheet-S03-XXXXXXX0-pdf.pdf",
+      "models": [
+        "Harwin_S03-10100300_can"
+      ],
+      "type": "clip_system"
+    },
+    {
+      "mpn": "S02-20150300",
+      "footprint": "Shield_Clips_Harwin_S02-20150300_20.2x15.2mm",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Clips_Harwin_S02-20150300_20.2x15.2mm.kicad_mod",
+      "outer_l": 20.2,
+      "outer_w": 15.2,
+      "height": 3.2,
+      "pad_extents": [
+        -10.61,
+        -8.11,
+        10.61,
+        8.11
+      ],
+      "pad_source": null,
+      "pad_width_derived": false,
+      "source_page": 3,
+      "source_url": "https://content.harwin.com/asset/ca46d615-8350-44f2-8498-a35286f94f67/DRG-02145-Technical-Drawing-Datasheet-S02-XXXXXXX0-pdf.pdf",
+      "models": [
+        "Harwin_S02-20150300_can"
+      ],
+      "type": "clip_system"
+    },
+    {
+      "mpn": "S02-30200250",
+      "footprint": "Shield_Clips_Harwin_S02-30200250_30.2x20.2mm",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Clips_Harwin_S02-30200250_30.2x20.2mm.kicad_mod",
+      "outer_l": 30.2,
+      "outer_w": 20.2,
+      "height": 2.7,
+      "pad_extents": [
+        -15.61,
+        -10.61,
+        15.61,
+        10.61
+      ],
+      "pad_source": null,
+      "pad_width_derived": false,
+      "source_page": 3,
+      "source_url": "https://content.harwin.com/asset/ca46d615-8350-44f2-8498-a35286f94f67/DRG-02145-Technical-Drawing-Datasheet-S02-XXXXXXX0-pdf.pdf",
+      "models": [
+        "Harwin_S02-30200250_can"
+      ],
+      "type": "clip_system"
+    },
+    {
+      "mpn": "S01-30300500",
+      "footprint": "Shield_Clips_Harwin_S01-30300500_30.3x30.3mm",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Clips_Harwin_S01-30300500_30.3x30.3mm.kicad_mod",
+      "outer_l": 30.3,
+      "outer_w": 30.3,
+      "height": 5.3,
+      "pad_extents": [
+        -16.29,
+        -16.29,
+        16.29,
+        16.29
+      ],
+      "pad_source": null,
+      "pad_width_derived": false,
+      "source_page": 1,
+      "source_url": "https://static.chipdip.ru/lib/490/DOC035490657.pdf",
+      "models": [
+        "Harwin_S01-30300500_can"
+      ],
+      "type": "clip_system"
+    },
+    {
+      "mpn": "BMI-S-101",
+      "footprint": "Shield_Laird_BMI-S_BMI-S-101_13.66x12.7x2.54mm",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Laird_BMI-S_BMI-S-101_13.66x12.7x2.54mm.kicad_mod",
+      "outer_l": 13.66,
+      "outer_w": 12.7,
+      "height": 2.54,
+      "pad_extents": [
+        -7.23,
+        -6.75,
+        7.23,
+        6.75
+      ],
+      "pad_source": "laird_pdf",
+      "pad_width_derived": false,
+      "source_page": 1,
+      "source_url": "https://www.laird.com/sites/default/files/bmi-s-101-sales.pdf",
+      "models": [
+        "Laird_BMI-S-101"
+      ],
+      "type": "one_piece"
+    },
+    {
+      "mpn": "BMI-S-102",
+      "footprint": "Shield_Laird_BMI-S_BMI-S-102_16.5x16.5x3.6mm",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Laird_BMI-S_BMI-S-102_16.5x16.5x3.6mm.kicad_mod",
+      "outer_l": 16.5,
+      "outer_w": 16.5,
+      "height": 3.6,
+      "pad_extents": [
+        -8.65,
+        -8.65,
+        8.65,
+        8.65
+      ],
+      "pad_source": "laird_pdf",
+      "pad_width_derived": true,
+      "source_page": 1,
+      "source_url": "https://www.laird.com/sites/default/files/bmi-s-102-sales.pdf",
+      "models": [
+        "Laird_BMI-S-102"
+      ],
+      "type": "one_piece"
+    },
+    {
+      "mpn": "BMI-S-103",
+      "footprint": "Shield_Laird_BMI-S_BMI-S-103_26.21x26.21x5.08mm",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Laird_BMI-S_BMI-S-103_26.21x26.21x5.08mm.kicad_mod",
+      "outer_l": 26.21,
+      "outer_w": 26.21,
+      "height": 5.08,
+      "pad_extents": [
+        -13.505,
+        -13.505,
+        13.505,
+        13.505
+      ],
+      "pad_source": "laird_pdf",
+      "pad_width_derived": false,
+      "source_page": 1,
+      "source_url": "https://www.laird.com/sites/default/files/bmi-s-103-sales.pdf",
+      "models": [
+        "Laird_BMI-S-103"
+      ],
+      "type": "one_piece"
+    },
+    {
+      "mpn": "BMI-S-104",
+      "footprint": "Shield_Laird_BMI-S_BMI-S-104_32x32x6mm",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Laird_BMI-S_BMI-S-104_32x32x6mm.kicad_mod",
+      "outer_l": 32.0,
+      "outer_w": 32.0,
+      "height": 6.0,
+      "pad_extents": [
+        -16.4,
+        -16.4,
+        16.4,
+        16.4
+      ],
+      "pad_source": "laird_pdf",
+      "pad_width_derived": false,
+      "source_page": 1,
+      "source_url": "https://www.laird.com/sites/default/files/bmi-s-104-sales.pdf",
+      "models": [
+        "Laird_BMI-S-104"
+      ],
+      "type": "one_piece"
+    },
+    {
+      "mpn": "BMI-S-107",
+      "footprint": "Shield_Laird_BMI-S_BMI-S-107_44.37x44.37x9.75mm",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Laird_BMI-S_BMI-S-107_44.37x44.37x9.75mm.kicad_mod",
+      "outer_l": 44.37,
+      "outer_w": 44.37,
+      "height": 9.75,
+      "pad_extents": [
+        -22.584999999999997,
+        -22.584999999999997,
+        22.584999999999997,
+        22.584999999999997
+      ],
+      "pad_source": "laird_pdf",
+      "pad_width_derived": false,
+      "source_page": 1,
+      "source_url": "https://www.laird.com/sites/default/files/bmi-s-107-sales.pdf",
+      "models": [
+        "Laird_BMI-S-107"
+      ],
+      "type": "one_piece"
+    },
+    {
+      "mpn": "36903205S",
+      "footprint": "Shield_Wurth_WE-SHC_36903205S_20.4x20.4x3.2mm",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Wurth_WE-SHC_36903205S_20.4x20.4x3.2mm.kicad_mod",
+      "outer_l": 20.4,
+      "outer_w": 20.4,
+      "height": 3.2,
+      "pad_extents": [
+        -10.6,
+        -10.6,
+        10.6,
+        10.6
+      ],
+      "pad_source": null,
+      "pad_width_derived": false,
+      "source_page": 1,
+      "source_url": "https://www.we-online.com/components/products/datasheet/36903205S.pdf",
+      "models": [
+        "Wurth_36903205S"
+      ],
+      "type": "one_piece"
+    },
+    {
+      "mpn": "36907406S",
+      "footprint": "Shield_Wurth_WE-SHC_36907406S_44.37x44.37x9.75mm",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Wurth_WE-SHC_36907406S_44.37x44.37x9.75mm.kicad_mod",
+      "outer_l": 44.37,
+      "outer_w": 44.37,
+      "height": 9.75,
+      "pad_extents": [
+        -22.58,
+        -22.58,
+        22.58,
+        22.58
+      ],
+      "pad_source": null,
+      "pad_width_derived": false,
+      "source_page": 1,
+      "source_url": "https://www.we-online.com/components/products/datasheet/36907406S.pdf",
+      "models": [
+        "Wurth_36907406S"
+      ],
+      "type": "one_piece"
+    },
+    {
+      "mpn": "36103205S",
+      "footprint": "Shield_Wurth_WE-SHC_36103205S_20.4x20.4x3mm_Frame",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Wurth_WE-SHC_36103205S_20.4x20.4x3mm_Frame.kicad_mod",
+      "outer_l": 20.4,
+      "outer_w": 20.4,
+      "height": 3.0,
+      "pad_extents": [
+        -10.75,
+        -10.75,
+        10.75,
+        10.75
+      ],
+      "pad_source": null,
+      "pad_width_derived": false,
+      "source_page": 1,
+      "source_url": "https://www.we-online.com/components/products/datasheet/36103205S.pdf",
+      "models": [
+        "Wurth_36103205S_frame",
+        "Wurth_36003200S_cover"
+      ],
+      "type": "frame"
+    },
+    {
+      "mpn": "36103166S",
+      "footprint": "Shield_Wurth_WE-SHC_36103166S_16.5x16.5x3.6mm_Frame",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Wurth_WE-SHC_36103166S_16.5x16.5x3.6mm_Frame.kicad_mod",
+      "outer_l": 16.5,
+      "outer_w": 16.5,
+      "height": 3.6,
+      "pad_extents": [
+        -8.65,
+        -8.65,
+        8.65,
+        8.65
+      ],
+      "pad_source": null,
+      "pad_width_derived": false,
+      "source_page": 1,
+      "source_url": "https://www.we-online.com/components/products/datasheet/36103166S.pdf",
+      "models": [
+        "Wurth_36103166S_frame",
+        "Wurth_36003160S_cover"
+      ],
+      "type": "frame"
+    }
+  ],
+  "models": [
+    {
+      "mpn": "S1721-46R",
+      "type": "clip",
+      "models": [
+        "Harwin_S1721-46R_clip"
+      ],
+      "bb": {
+        "xmin": -2.625,
+        "xmax": 2.625,
+        "ymin": -0.535,
+        "ymax": 0.535,
+        "zmin": 0.0,
+        "zmax": 2.23,
+        "dx": 5.25,
+        "dy": 1.07,
+        "dz": 2.23,
+        "cx": 0.0,
+        "cy": 0.0
+      }
+    },
+    {
+      "mpn": "S1711-46R",
+      "type": "clip",
+      "models": [
+        "Harwin_S1711-46R_clip"
+      ],
+      "bb": {
+        "xmin": -4.395,
+        "xmax": 4.395,
+        "ymin": -1.14,
+        "ymax": 1.14,
+        "zmin": 0.0,
+        "zmax": 3.55,
+        "dx": 8.79,
+        "dy": 2.28,
+        "dz": 3.55,
+        "cx": 0.0,
+        "cy": 0.0
+      }
+    },
+    {
+      "mpn": "S03-10100300",
+      "type": "clip_system",
+      "models": [
+        "Harwin_S03-10100300_can"
+      ],
+      "bb": {
+        "xmin": -5.075,
+        "xmax": 5.075,
+        "ymin": -5.075,
+        "ymax": 5.075,
+        "zmin": 0.05,
+        "zmax": 3.1999999999999997,
+        "dx": 10.15,
+        "dy": 10.15,
+        "dz": 3.15,
+        "cx": 0.0,
+        "cy": 0.0
+      },
+      "seat": {
+        "clip_mpn": "S1721-46R",
+        "can_seat_z": 0.05,
+        "can_grip_height": 1.55
+      }
+    },
+    {
+      "mpn": "S02-20150300",
+      "type": "clip_system",
+      "models": [
+        "Harwin_S02-20150300_can"
+      ],
+      "bb": {
+        "xmin": -10.1,
+        "xmax": 10.1,
+        "ymin": -7.6,
+        "ymax": 7.6,
+        "zmin": 0.05,
+        "zmax": 3.25,
+        "dx": 20.2,
+        "dy": 15.2,
+        "dz": 3.2,
+        "cx": 0.0,
+        "cy": 0.0
+      },
+      "seat": {
+        "clip_mpn": "S1721-46R",
+        "can_seat_z": 0.05,
+        "can_grip_height": 1.55
+      }
+    },
+    {
+      "mpn": "S02-30200250",
+      "type": "clip_system",
+      "models": [
+        "Harwin_S02-30200250_can"
+      ],
+      "bb": {
+        "xmin": -15.1,
+        "xmax": 15.1,
+        "ymin": -10.1,
+        "ymax": 10.1,
+        "zmin": 0.05,
+        "zmax": 2.75,
+        "dx": 30.2,
+        "dy": 20.2,
+        "dz": 2.7,
+        "cx": 0.0,
+        "cy": 0.0
+      },
+      "seat": {
+        "clip_mpn": "S1721-46R",
+        "can_seat_z": 0.05,
+        "can_grip_height": 1.55
+      }
+    },
+    {
+      "mpn": "S01-30300500",
+      "type": "clip_system",
+      "models": [
+        "Harwin_S01-30300500_can"
+      ],
+      "bb": {
+        "xmin": -15.15,
+        "xmax": 15.15,
+        "ymin": -15.15,
+        "ymax": 15.15,
+        "zmin": 0.0,
+        "zmax": 5.3,
+        "dx": 30.3,
+        "dy": 30.3,
+        "dz": 5.3,
+        "cx": 0.0,
+        "cy": 0.0
+      },
+      "seat": {
+        "clip_mpn": "S1711-46R",
+        "can_seat_z": 0.0,
+        "can_grip_height": 2.7
+      }
+    },
+    {
+      "mpn": "BMI-S-101",
+      "type": "one_piece",
+      "models": [
+        "Laird_BMI-S-101"
+      ],
+      "bb": {
+        "xmin": -6.83,
+        "xmax": 6.83,
+        "ymin": -6.35,
+        "ymax": 6.35,
+        "zmin": 0.0,
+        "zmax": 2.54,
+        "dx": 13.66,
+        "dy": 12.7,
+        "dz": 2.54,
+        "cx": 0.0,
+        "cy": 0.0
+      }
+    },
+    {
+      "mpn": "BMI-S-102",
+      "type": "one_piece",
+      "models": [
+        "Laird_BMI-S-102"
+      ],
+      "bb": {
+        "xmin": -8.25,
+        "xmax": 8.25,
+        "ymin": -8.25,
+        "ymax": 8.25,
+        "zmin": 0.0,
+        "zmax": 3.6,
+        "dx": 16.5,
+        "dy": 16.5,
+        "dz": 3.6,
+        "cx": 0.0,
+        "cy": 0.0
+      }
+    },
+    {
+      "mpn": "BMI-S-103",
+      "type": "one_piece",
+      "models": [
+        "Laird_BMI-S-103"
+      ],
+      "bb": {
+        "xmin": -13.105,
+        "xmax": 13.105,
+        "ymin": -13.105,
+        "ymax": 13.105,
+        "zmin": 0.0,
+        "zmax": 5.08,
+        "dx": 26.21,
+        "dy": 26.21,
+        "dz": 5.08,
+        "cx": 0.0,
+        "cy": 0.0
+      }
+    },
+    {
+      "mpn": "BMI-S-104",
+      "type": "one_piece",
+      "models": [
+        "Laird_BMI-S-104"
+      ],
+      "bb": {
+        "xmin": -16.0,
+        "xmax": 16.0,
+        "ymin": -16.0,
+        "ymax": 16.0,
+        "zmin": 0.0,
+        "zmax": 6.0,
+        "dx": 32.0,
+        "dy": 32.0,
+        "dz": 6.0,
+        "cx": 0.0,
+        "cy": 0.0
+      }
+    },
+    {
+      "mpn": "BMI-S-107",
+      "type": "one_piece",
+      "models": [
+        "Laird_BMI-S-107"
+      ],
+      "bb": {
+        "xmin": -22.185,
+        "xmax": 22.185,
+        "ymin": -22.185,
+        "ymax": 22.185,
+        "zmin": 0.0,
+        "zmax": 9.75,
+        "dx": 44.37,
+        "dy": 44.37,
+        "dz": 9.75,
+        "cx": 0.0,
+        "cy": 0.0
+      }
+    },
+    {
+      "mpn": "36903205S",
+      "type": "one_piece",
+      "models": [
+        "Wurth_36903205S"
+      ],
+      "bb": {
+        "xmin": -10.2,
+        "xmax": 10.2,
+        "ymin": -10.2,
+        "ymax": 10.2,
+        "zmin": 0.0,
+        "zmax": 3.2,
+        "dx": 20.4,
+        "dy": 20.4,
+        "dz": 3.2,
+        "cx": 0.0,
+        "cy": 0.0
+      }
+    },
+    {
+      "mpn": "36907406S",
+      "type": "one_piece",
+      "models": [
+        "Wurth_36907406S"
+      ],
+      "bb": {
+        "xmin": -22.185,
+        "xmax": 22.185,
+        "ymin": -22.185,
+        "ymax": 22.185,
+        "zmin": 0.0,
+        "zmax": 9.75,
+        "dx": 44.37,
+        "dy": 44.37,
+        "dz": 9.75,
+        "cx": 0.0,
+        "cy": 0.0
+      }
+    },
+    {
+      "mpn": "36103205S",
+      "type": "frame",
+      "models": [
+        "Wurth_36103205S_frame",
+        "Wurth_36003200S_cover"
+      ],
+      "bb": {
+        "xmin": -10.2,
+        "xmax": 10.2,
+        "ymin": -10.2,
+        "ymax": 10.2,
+        "zmin": 0.0,
+        "zmax": 3.0,
+        "dx": 20.4,
+        "dy": 20.4,
+        "dz": 3.0,
+        "cx": 0.0,
+        "cy": 0.0
+      },
+      "cover": {
+        "mpn": "36003200S",
+        "z_offset": 0.0,
+        "bb_height": 3.2,
+        "combined_height": 3.2,
+        "height_assembled": 3.2
+      }
+    },
+    {
+      "mpn": "36003200S",
+      "type": "cover",
+      "models": [
+        "Wurth_36003200S_cover"
+      ],
+      "bb": {
+        "xmin": -10.45,
+        "xmax": 10.45,
+        "ymin": -10.45,
+        "ymax": 10.45,
+        "zmin": 0.0,
+        "zmax": 3.2,
+        "dx": 20.9,
+        "dy": 20.9,
+        "dz": 3.2,
+        "cx": 0.0,
+        "cy": 0.0
+      }
+    },
+    {
+      "mpn": "36103166S",
+      "type": "frame",
+      "models": [
+        "Wurth_36103166S_frame",
+        "Wurth_36003160S_cover"
+      ],
+      "bb": {
+        "xmin": -8.25,
+        "xmax": 8.25,
+        "ymin": -8.25,
+        "ymax": 8.25,
+        "zmin": 0.0,
+        "zmax": 3.6,
+        "dx": 16.5,
+        "dy": 16.5,
+        "dz": 3.6,
+        "cx": 0.0,
+        "cy": 0.0
+      },
+      "cover": {
+        "mpn": "36003160S",
+        "z_offset": 0.0,
+        "bb_height": 3.6,
+        "combined_height": 3.6,
+        "height_assembled": 3.6
+      }
+    },
+    {
+      "mpn": "36003160S",
+      "type": "cover",
+      "models": [
+        "Wurth_36003160S_cover"
+      ],
+      "bb": {
+        "xmin": -8.48,
+        "xmax": 8.48,
+        "ymin": -8.48,
+        "ymax": 8.48,
+        "zmin": 0.0,
+        "zmax": 3.6,
+        "dx": 16.96,
+        "dy": 16.96,
+        "dz": 3.6,
+        "cx": 0.0,
+        "cy": 0.0
+      }
+    }
+  ]
+}

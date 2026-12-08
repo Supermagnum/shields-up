@@ -1,0 +1,328 @@
+# Würth Elektronik WE-SHC — first batch
+# Dimensions from manufacturer datasheets only. Catalog marketing sizes are noted where they differ.
+# Lifecycle: checked on https://www.we-online.com/en/components/products/WE-SHC (Status Active, 2026-12-08).
+
+schema_version: 1
+vendor: Wurth
+series_default: WE-SHC
+kicad_3d_env: EMI_SHIELDS_3D
+
+parts:
+  # -------------------------------------------------------------------------
+  # One-piece
+  # -------------------------------------------------------------------------
+  - mpn: "36903205S"
+    vendor: Wurth
+    series: WE-SHC
+    type: one_piece
+    lifecycle: active
+    lifecycle_source:
+      url: "https://www.we-online.com/en/components/products/WE-SHC"
+      note: "Product table Status Active; Production is active; Expected lifetime >10 years. Checked 2026-12-08."
+    mates_with: []
+    outer_l: 20.4
+    outer_w: 20.4
+    height: 3.2
+    height_assembled: null
+    wall_t: 0.2
+    corner: radius
+    corner_r: 0.2
+    pad_style: segmented
+    land_pattern: datasheet
+    vent_holes: false
+    pads:
+      # Recommended land pattern, datasheet page 1
+      outer_extent: 21.2   # outer edge of pad ring
+      pad_width: 1.0
+      side_pad_len: 7.5
+      corner_pad_len: 3.3
+      gap_side_to_corner: 2.9
+      # Remaining gap/fillet callouts on DS: 2.1 / 5.4 / 2.1 / 2.5 — see source.page
+    source:
+      url: "https://www.we-online.com/components/products/datasheet/36903205S.pdf"
+      rev: "001.002"
+      date: "2020-11-12"
+      page: 1
+      checked_by: "ViMa"
+      values:
+        outer_l: {page: 1, note: "Outer 20,4 ±0,1"}
+        outer_w: {page: 1, note: "Outer 20,4 ±0,1"}
+        height: {page: 1, note: "3,2 ±0,05 sectional"}
+        wall_t: {page: 1, note: "Material Thickness t = 0.2 mm"}
+        land_pattern: {page: 1, note: "Recommended Land Pattern"}
+      catalog_note: "WE product table lists L/W/H as 20/20/3 mm (inner/marketing); library uses Outer and sectional height from the datasheet."
+
+  - mpn: "36903305S"
+    vendor: Wurth
+    series: WE-SHC
+    type: one_piece
+    buildable: false
+    incomplete_reason: >
+      Land-pattern callout 17,5 on datasheets/wurth/36903305S.pdf page 1 is ambiguous:
+      reading it as pad-ring half-extent gives outer_extent 35.0 mm (2.3 mm overhang on a
+      30.4 mm can). Other WE-SHC cans overhang 0.2–0.4 mm. Outer/height from the same PDF
+      are clear (Outer 30,4 ±0,1; 3,2 ±0,05) but copper will not be generated until the
+      17,5 / 6,85 land-pattern geometry is confirmed visually against pad placement.
+    lifecycle: active
+    lifecycle_source:
+      url: "https://www.we-online.com/en/components/products/WE-SHC"
+      note: "Status Active; Production is active. Checked 2026-12-08."
+    mates_with: []
+    outer_l: 30.4
+    outer_w: 30.4
+    height: 3.2
+    height_assembled: null
+    wall_t: 0.2
+    corner: radius
+    corner_r: 0.2
+    pad_style: segmented
+    land_pattern: datasheet
+    vent_holes: false
+    pads:
+      outer_extent: null
+      pad_width: 1.0
+      side_pad_len: 7.5
+      corner_pad_len: 3.3
+      gap_side_to_corner: 2.9
+    source:
+      url: "https://www.we-online.com/components/products/datasheet/36903305S.pdf"
+      local: "datasheets/wurth/36903305S.pdf"
+      rev: "001.002"
+      date: "2020-11-12"
+      page: 1
+      checked_by: "ViMa"
+      values:
+        outer_l: {page: 1, quote: "Outer 30,4 ±0,1"}
+        outer_w: {page: 1, quote: "Outer 30,4 ±0,1"}
+        height: {page: 1, quote: "3,2 ±0,05"}
+        wall_t: {page: 1, quote: "Material Thickness t = 0.2 mm"}
+        land_pattern: {page: 1, quote: "Recommended Land Pattern: 17,5 / 6,85 / 7,5 / 3,3 / 1,0 / 2,9 (17,5 interpretation blocked)"}
+      catalog_note: "WE product table lists 30/30/3 mm; drawing Outer 30.4 / height 3.2."
+
+  - mpn: "36907406S"
+    vendor: Wurth
+    series: WE-SHC
+    type: one_piece
+    lifecycle: active
+    lifecycle_source:
+      url: "https://www.we-online.com/en/components/products/WE-SHC"
+      note: "Status Active; Production is active. Checked 2026-12-08."
+    mates_with: []
+    # Same outer envelope as Laird BMI-S-107 — independently on this PDF
+    envelope_peers: ["BMI-S-107"]
+    envelope_peers_note: "Verified independently on datasheets/wurth/36907406S.pdf page 1"
+    outer_l: 44.37
+    outer_w: 44.37
+    height: 9.75
+    height_assembled: null
+    wall_t: 0.2
+    corner: radius
+    corner_r: 0.55
+    pad_style: pitch_ring
+    land_pattern: datasheet
+    vent_holes: true
+    vent:
+      hole_d: 1.6
+      pitch: 5.0
+      edge_offset: 4.69
+    pads:
+      # datasheets/wurth/36907406S.pdf page 1 Recommended Land Pattern
+      # outer_extent = 2×7,58 + 30,0 = 45.16 (0.395 mm overhang — family-typical)
+      # pad centres ±15,±9,±3 from pitch 6,0 and span 30,0 / 18,0
+      outer_extent: 45.16
+      pad_width: 1.0
+      pad_len: 2.9
+      pads_per_side: 6
+      corner_to_first_pad_centre: 7.58
+      pitch: 6.0
+    source:
+      url: "https://www.we-online.com/components/products/datasheet/36907406S.pdf"
+      local: "datasheets/wurth/36907406S.pdf"
+      rev: "001.002"
+      date: "2020-11-12"
+      page: 1
+      checked_by: "ViMa"
+      values:
+        outer_l: {page: 1, quote: "Outer 44,37 ±0,1"}
+        outer_w: {page: 1, quote: "Outer 44,37 ±0,1"}
+        height: {page: 1, quote: "9,75 ±0,1"}
+        wall_t: {page: 1, quote: "Material Thickness t = 0.2 mm"}
+        land_pattern: {page: 1, quote: "Recommended Land Pattern: 7,58 / 30,0 / 18,0 / 6,0 / 3,3 / 2,9 / 1,0"}
+        vent: {page: 1, quote: "Ø1,6; 4,69 / 5,0 hole grid"}
+      catalog_note: "WE/DigiKey tables list 43.97 (inner) and height 9.55; library uses Outer/height from drawing."
+
+  # -------------------------------------------------------------------------
+  # Two-piece frames (footprint + dual 3D: frame and cover). Covers have no footprint.
+  # -------------------------------------------------------------------------
+  - mpn: "36103205S"
+    vendor: Wurth
+    series: WE-SHC
+    type: frame
+    lifecycle: active
+    lifecycle_source:
+      url: "https://www.we-online.com/en/components/products/WE-SHC"
+      note: "Status Active; Production is active. Checked 2026-12-08."
+    mates_with: ["36003200S"]
+    cover_mpn: "36003200S"
+    outer_l: 20.4
+    outer_w: 20.4
+    height: 3.0
+    height_assembled: 3.2
+    wall_t: 0.2
+    corner: radius
+    corner_r: 0.15
+    pad_style: segmented
+    land_pattern: datasheet
+    vent_holes: false
+    models:
+      - role: frame
+        default_visible: true
+      - role: cover
+        mpn: "36003200S"
+        default_visible: true
+        # seated at assembled height; hideable in 3D viewer as separate model entry
+        z_offset: 0.0
+    pads:
+      outer_extent: 21.5
+      pad_width: 1.0
+      side_pad_len: 7.5
+      corner_pad_len: 3.3
+    source:
+      url: "https://www.we-online.com/components/products/datasheet/36103205S.pdf"
+      rev: "001.004"
+      date: "2020-11-12"
+      page: 1
+      checked_by: "ViMa"
+      values:
+        outer_l: {page: 1, note: "Outer 20,4 ±0,1"}
+        outer_w: {page: 1, note: "Outer 20,4 ±0,1"}
+        height: {page: 1, note: "Frame 3,0 ±0,1"}
+        height_assembled: {page: 1, note: "Assembly with SMD Frame 3,2 ±0,1"}
+        wall_t: {page: 1, note: "Material Thickness t = 0.2 mm"}
+        land_pattern: {page: 1, note: "Recommended Land Pattern; outer 21,5"}
+        cover_mpn: {page: 1, note: "Assembly with Top Cover; Suitable for 36003200S on product page"}
+
+  - mpn: "36003200S"
+    vendor: Wurth
+    series: WE-SHC
+    type: cover
+    lifecycle: active
+    lifecycle_source:
+      url: "https://www.we-online.com/en/components/products/WE-SHC"
+      note: "Status Active; Production is active. Checked 2026-12-08."
+    mates_with: ["36103205S", "36503205S"]
+    footprint: false
+    symbol: Shield_Cover_Wurth_36003200S
+    outer_l: 20.9
+    outer_w: 20.9
+    height: 3.2
+    # cover height as drawn for assembly; frame height_assembled is authoritative for stack
+    height_assembled: 3.2
+    wall_t: 0.2
+    corner: radius
+    pad_style: none
+    land_pattern: null
+    vent_holes: false
+    source:
+      url: "https://www.we-online.com/components/products/datasheet/36003200S.pdf"
+      rev: "001.004"
+      date: "2020-11-12"
+      page: 1
+      checked_by: "ViMa"
+      values:
+        outer_l: {page: 1, note: "Outer 20,9 ±0,1"}
+        outer_w: {page: 1, note: "Outer 20,9 ±0,1"}
+        height: {page: 1, note: "Assembly height 3,2 ±0,1 with SMD frame"}
+        wall_t: {page: 1, note: "Material Thickness t = 0.2 mm"}
+
+  - mpn: "36103166S"
+    vendor: Wurth
+    series: WE-SHC
+    type: frame
+    lifecycle: active
+    lifecycle_source:
+      url: "https://www.we-online.com/en/components/products/WE-SHC"
+      note: "Status Active; Production is active. Checked 2026-12-08."
+    mates_with: ["36003160S"]
+    cover_mpn: "36003160S"
+    # Same outer envelope as Laird BMI-S-102 — independently on this PDF (Outer, not Inner)
+    envelope_peers: ["BMI-S-102"]
+    envelope_peers_note: "Verified independently on datasheets/wurth/36103166S.pdf page 1 (Outer 16,5)"
+    outer_l: 16.5
+    outer_w: 16.5
+    height: 3.6
+    height_assembled: 3.6
+    wall_t: 0.2
+    corner: radius
+    corner_r: 0.15
+    pad_style: segmented
+    land_pattern: datasheet
+    vent_holes: false
+    models:
+      - role: frame
+        default_visible: true
+      - role: cover
+        mpn: "36003160S"
+        default_visible: true
+        z_offset: 0.0
+    pads:
+      # datasheets/wurth/36103166S.pdf page 1 Recommended Land Pattern
+      # outer_extent 17,3 → 0.4 mm overhang (family-typical)
+      outer_extent: 17.3
+      pad_width: 1.0
+      side_pad_len: 3.3
+      corner_pad_len: 4.35
+    source:
+      url: "https://www.we-online.com/components/products/datasheet/36103166S.pdf"
+      local: "datasheets/wurth/36103166S.pdf"
+      rev: "001.002"
+      date: "2020-11-12"
+      page: 1
+      checked_by: "ViMa"
+      values:
+        outer_l: {page: 1, quote: "Outer 16,5 ±0,1"}
+        outer_w: {page: 1, quote: "Outer 16,5 ±0,1"}
+        inner_l: {page: 1, quote: "Inner 16,1 ±0,1"}
+        height: {page: 1, quote: "3,6 ±0,05"}
+        wall_t: {page: 1, quote: "Material Thickness t = 0.2 mm"}
+        land_pattern: {page: 1, quote: "Recommended Land Pattern: 17,3 / 4,35 / 3,3 / 1,0"}
+        cover_mpn: {page: 1, quote: "Assembly with SMD Frame / Top Cover (mate 36003160S)"}
+      catalog_note: >
+        DigiKey/WE product tables list Length 16.10 mm — that is the Inner 16,1 from this
+        drawing, not Outer. Library uses Outer 16,5 ±0,1 from datasheets/wurth/36103166S.pdf p.1.
+
+  - mpn: "36003160S"
+    vendor: Wurth
+    series: WE-SHC
+    type: cover
+    lifecycle: active
+    lifecycle_source:
+      url: "https://www.we-online.com/en/components/products/WE-SHC"
+      note: "Status Active; Production is active. Checked 2026-12-08."
+    mates_with: ["36103166S"]
+    footprint: false
+    symbol: Shield_Cover_Wurth_36003160S
+    # Outer 16.96 > frame Outer 16.5 — cover fits over frame
+    outer_l: 16.96
+    outer_w: 16.96
+    height: 2.0
+    # cover shell 2,0 ±0,05; assembled stack height from frame DS 3,6
+    height_assembled: 3.6
+    wall_t: 0.2
+    corner: radius
+    pad_style: none
+    land_pattern: null
+    vent_holes: false
+    source:
+      url: "https://www.we-online.com/components/products/datasheet/36003160S.pdf"
+      local: "datasheets/wurth/36003160S.pdf"
+      rev: "001.002"
+      date: "2020-11-12"
+      page: 1
+      checked_by: "ViMa"
+      values:
+        outer_l: {page: 1, quote: "Outer 16,96 ±0,1"}
+        outer_w: {page: 1, quote: "Outer 16,96 ±0,1"}
+        height: {page: 1, quote: "2,0 ±0,05"}
+        height_assembled: {page: 1, quote: "Assembly with SMD Frame (mate frame height 3,6)"}
+        wall_t: {page: 1, quote: "Material Thickness t = 0.2 mm"}
