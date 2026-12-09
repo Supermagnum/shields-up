@@ -129,12 +129,14 @@ parts:
       # datasheets/wurth/36907406S.pdf page 1 Recommended Land Pattern
       # outer_extent = 2×7,58 + 30,0 = 45.16 (0.395 mm overhang — family-typical)
       # pad centres ±15,±9,±3 from pitch 6,0 and span 30,0 / 18,0
+      # L-corners: 3,3 outer leg (drawing); gap corner→first mid ≈ 2,9
       outer_extent: 45.16
       pad_width: 1.0
       pad_len: 2.9
       pads_per_side: 6
       corner_to_first_pad_centre: 7.58
       pitch: 6.0
+      corner_pad_len: 3.3
     source:
       url: "https://www.we-online.com/components/products/datasheet/36907406S.pdf"
       local: "datasheets/wurth/36907406S.pdf"
@@ -147,7 +149,7 @@ parts:
         outer_w: {page: 1, quote: "Outer 44,37 ±0,1"}
         height: {page: 1, quote: "9,75 ±0,1"}
         wall_t: {page: 1, quote: "Material Thickness t = 0.2 mm"}
-        land_pattern: {page: 1, quote: "Recommended Land Pattern: 7,58 / 30,0 / 18,0 / 6,0 / 3,3 / 2,9 / 1,0"}
+        land_pattern: {page: 1, quote: "Recommended Land Pattern: 7,58 / 30,0 / 18,0 / 6,0 / 3,3 (L-corner) / 2,9 / 1,0"}
         vent: {page: 1, quote: "Ø1,6; 4,69 / 5,0 hole grid"}
       catalog_note: "WE/DigiKey tables list 43.97 (inner) and height 9.55; library uses Outer/height from drawing."
 

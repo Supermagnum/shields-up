@@ -1,13 +1,9 @@
 {
   "env": {
-    "timestamp": "2026-12-08T17:25:18.041493+00:00",
+    "timestamp": "2026-12-09T02:39:31.137953+00:00",
     "kicad_cli": "10.0.8",
     "cadquery": "2.8.0",
-    "kicad_library_utils": {
-      "path": "/tmp/kicad-library-utils",
-      "commit": "90b0af91eaffcd91552027c3bfd166896f78c7de",
-      "note": "upstream archived; used for klc-check scripts"
-    }
+    "kicad_library_utils": "not found at /tmp/kicad-library-utils"
   },
   "built": [
     "S1721-46R",

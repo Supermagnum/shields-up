@@ -2,7 +2,7 @@
 
 - kicad-cli: `10.0.8`
 - CadQuery: `2.8.0`
-- kicad-library-utils: `{'path': '/tmp/kicad-library-utils', 'commit': '90b0af91eaffcd91552027c3bfd166896f78c7de', 'note': 'upstream archived; used for klc-check scripts'}`
+- kicad-library-utils: `not found at /tmp/kicad-library-utils`
 
 ## Built
 - S1721-46R
@@ -29,3 +29,6 @@
 
 ## Results
 Hard checks passed.
+
+### KLC notes (see klc_*_log.txt)
+- kicad-library-utils not available; KLC checks skipped

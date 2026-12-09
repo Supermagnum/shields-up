@@ -66,11 +66,27 @@ def _polyline(layer: str, width: float, pts: list[tuple[float, float]], closed: 
     return "\n".join(lines)
 
 
-def _pad_smd(num: str, x: float, y: float, sx: float, sy: float, layers: str | None = None) -> str:
+def _pad_smd(
+    num: str,
+    x: float,
+    y: float,
+    sx: float,
+    sy: float,
+    layers: str | None = None,
+    *,
+    shape: str = "roundrect",
+    rot: float | None = None,
+) -> str:
     if layers is None:
         layers = '"F.Cu" "F.Paste" "F.Mask"'
+    at = f"{x:.4f} {y:.4f}" if rot is None else f"{x:.4f} {y:.4f} {rot:.0f}"
+    if shape == "rect":
+        return (
+            f'  (pad "{num}" smd rect (at {at}) (size {sx:.4f} {sy:.4f})\n'
+            f"    (layers {layers}))"
+        )
     return (
-        f'  (pad "{num}" smd roundrect (at {x:.4f} {y:.4f}) (size {sx:.4f} {sy:.4f})\n'
+        f'  (pad "{num}" smd roundrect (at {at}) (size {sx:.4f} {sy:.4f})\n'
         f"    (layers {layers})\n"
         f"    (roundrect_rratio 0.25))"
     )
@@ -174,7 +190,11 @@ def _segmented_ring_pads(part: dict[str, Any]) -> list[tuple[float, float, float
 
 
 def _pitch_ring_pads(part: dict[str, Any]) -> list[tuple[float, float, float, float]]:
-    """Pads at equal pitch along each side (Würth large one-piece style)."""
+    """Pads at equal pitch along each side (Würth large one-piece style).
+
+    When ``corner_pad_len`` is set (datasheet L-corners), each corner is two
+    rectangles meeting at 90 degrees, same topology as ``_segmented_ring_pads``.
+    """
     pads = part.get("pads") or {}
     pw = float(pads["pad_width"])
     plen = float(pads["pad_len"])
@@ -201,6 +221,22 @@ def _pitch_ring_pads(part: dict[str, Any]) -> list[tuple[float, float, float, fl
     for y in xs:
         result.append((-pad_c, y, pw, plen))  # left
         result.append((+pad_c, y, pw, plen))  # right
+
+    # L-shaped corners (e.g. 36907406S Recommended Land Pattern).
+    # Use sharp rect pads so the outer 90° vertex is filled (roundrect notches it).
+    corner_len = pads.get("corner_pad_len")
+    if corner_len is not None:
+        corner_len = float(corner_len)
+        for sx in (-1.0, 1.0):
+            for sy in (-1.0, 1.0):
+                # horizontal leg along top/bottom
+                result.append(
+                    (sx * (half_out - corner_len / 2.0), sy * pad_c, corner_len, pw, "rect")
+                )
+                # vertical leg along left/right
+                result.append(
+                    (sx * pad_c, sy * (half_out - corner_len / 2.0), pw, corner_len, "rect")
+                )
     return result
 
 
@@ -344,12 +380,12 @@ def pad_extents(pads: list[tuple]) -> tuple[float, float, float, float]:
     min_x = min_y = float("inf")
     max_x = max_y = float("-inf")
     for p in pads:
-        if len(p) == 5:
-            x, y, sx, sy, rot = p
-            if abs(rot) == 90:
+        if len(p) >= 5 and not isinstance(p[4], str):
+            x, y, sx, sy, rot = p[0], p[1], p[2], p[3], p[4]
+            if abs(float(rot)) == 90:
                 sx, sy = sy, sx
         else:
-            x, y, sx, sy = p
+            x, y, sx, sy = p[0], p[1], p[2], p[3]
         min_x = min(min_x, x - sx / 2)
         max_x = max(max_x, x + sx / 2)
         min_y = min(min_y, y - sy / 2)
@@ -477,18 +513,15 @@ def generate_footprint(part: dict[str, Any], all_parts: list[dict[str, Any]] | N
         lines.append(_property("Land_Pattern", "derived"))
         lines.append(_property("Clip_Rule", str(part.get("clip_rule", "derived_v1"))))
 
-    # Pads (all number 1)
+    # Pads (all number 1). Tuple forms:
+    #   (x,y,sx,sy) | (x,y,sx,sy,rot_deg) | (x,y,sx,sy,"rect")
     for p in pads_rect:
-        if len(p) == 5:
+        if len(p) == 5 and isinstance(p[4], str):
+            x, y, sx, sy, shape = p
+            lines.append(_pad_smd("1", x, y, sx, sy, shape=shape))
+        elif len(p) == 5:
             x, y, sx, sy, rot = p
-            if abs(rot) == 90:
-                lines.append(
-                    f'  (pad "1" smd roundrect (at {x:.4f} {y:.4f} {rot:.0f}) (size {sx:.4f} {sy:.4f})\n'
-                    f'    (layers "F.Cu" "F.Paste" "F.Mask")\n'
-                    f"    (roundrect_rratio 0.25))"
-                )
-            else:
-                lines.append(_pad_smd("1", x, y, sx, sy))
+            lines.append(_pad_smd("1", x, y, sx, sy, rot=float(rot)))
         else:
             x, y, sx, sy = p
             lines.append(_pad_smd("1", x, y, sx, sy))
