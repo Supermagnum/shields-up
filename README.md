@@ -59,7 +59,7 @@ Footprints reference `${EMI_SHIELDS_3D}/emi-shields.3dshapes/...`.
 | --- | --- |
 | `EMI_Shields` | `<clone>/emi-shields.pretty` |
 
-Use nickname **`EMI_Shields`** exactly — symbol Footprint fields are KiCad LIB_IDs of the form `EMI_Shields:<FootprintName>`.
+Nickname **`EMI_Shields`** is recommended. Symbol Footprint fields store the footprint entry name (a valid LIB_ID item name); pin as `EMI_Shields:<FootprintName>` in the schematic if you want a fully qualified LIB_ID.
 
 Global or project-local is fine.
 
