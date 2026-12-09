@@ -98,7 +98,7 @@
         )
       )
     )
-    (property "Footprint" "Shield_Clip_Harwin_S1721-46R"
+    (property "Footprint" "EMI_Shields:Shield_Clip_Harwin_S1721-46R"
       (at 0 0 0)
       (hide yes)      (effects
         (font
@@ -200,7 +200,7 @@
         )
       )
     )
-    (property "Footprint" "Shield_Clip_Harwin_S1711-46R"
+    (property "Footprint" "EMI_Shields:Shield_Clip_Harwin_S1711-46R"
       (at 0 0 0)
       (hide yes)      (effects
         (font
@@ -302,7 +302,7 @@
         )
       )
     )
-    (property "Footprint" "Shield_Clips_Harwin_S03-10100300_10.15x10.15mm"
+    (property "Footprint" "EMI_Shields:Shield_Clips_Harwin_S03-10100300_10.15x10.15mm"
       (at 0 0 0)
       (hide yes)      (effects
         (font
@@ -404,7 +404,7 @@
         )
       )
     )
-    (property "Footprint" "Shield_Clips_Harwin_S02-20150300_20.2x15.2mm"
+    (property "Footprint" "EMI_Shields:Shield_Clips_Harwin_S02-20150300_20.2x15.2mm"
       (at 0 0 0)
       (hide yes)      (effects
         (font
@@ -506,7 +506,7 @@
         )
       )
     )
-    (property "Footprint" "Shield_Clips_Harwin_S02-30200250_30.2x20.2mm"
+    (property "Footprint" "EMI_Shields:Shield_Clips_Harwin_S02-30200250_30.2x20.2mm"
       (at 0 0 0)
       (hide yes)      (effects
         (font
@@ -608,7 +608,7 @@
         )
       )
     )
-    (property "Footprint" "Shield_Clips_Harwin_S01-30300500_30.3x30.3mm"
+    (property "Footprint" "EMI_Shields:Shield_Clips_Harwin_S01-30300500_30.3x30.3mm"
       (at 0 0 0)
       (hide yes)      (effects
         (font
@@ -710,7 +710,7 @@
         )
       )
     )
-    (property "Footprint" "Shield_Laird_BMI-S_BMI-S-101_13.66x12.7x2.54mm"
+    (property "Footprint" "EMI_Shields:Shield_Laird_BMI-S_BMI-S-101_13.66x12.7x2.54mm"
       (at 0 0 0)
       (hide yes)      (effects
         (font
@@ -812,7 +812,7 @@
         )
       )
     )
-    (property "Footprint" "Shield_Laird_BMI-S_BMI-S-102_16.5x16.5x3.6mm"
+    (property "Footprint" "EMI_Shields:Shield_Laird_BMI-S_BMI-S-102_16.5x16.5x3.6mm"
       (at 0 0 0)
       (hide yes)      (effects
         (font
@@ -914,7 +914,7 @@
         )
       )
     )
-    (property "Footprint" "Shield_Laird_BMI-S_BMI-S-103_26.21x26.21x5.08mm"
+    (property "Footprint" "EMI_Shields:Shield_Laird_BMI-S_BMI-S-103_26.21x26.21x5.08mm"
       (at 0 0 0)
       (hide yes)      (effects
         (font
@@ -1016,7 +1016,7 @@
         )
       )
     )
-    (property "Footprint" "Shield_Laird_BMI-S_BMI-S-104_32x32x6mm"
+    (property "Footprint" "EMI_Shields:Shield_Laird_BMI-S_BMI-S-104_32x32x6mm"
       (at 0 0 0)
       (hide yes)      (effects
         (font
@@ -1118,7 +1118,7 @@
         )
       )
     )
-    (property "Footprint" "Shield_Laird_BMI-S_BMI-S-107_44.37x44.37x9.75mm"
+    (property "Footprint" "EMI_Shields:Shield_Laird_BMI-S_BMI-S-107_44.37x44.37x9.75mm"
       (at 0 0 0)
       (hide yes)      (effects
         (font
@@ -1220,7 +1220,7 @@
         )
       )
     )
-    (property "Footprint" "Shield_Wurth_WE-SHC_36903205S_20.4x20.4x3.2mm"
+    (property "Footprint" "EMI_Shields:Shield_Wurth_WE-SHC_36903205S_20.4x20.4x3.2mm"
       (at 0 0 0)
       (hide yes)      (effects
         (font
@@ -1322,7 +1322,7 @@
         )
       )
     )
-    (property "Footprint" "Shield_Wurth_WE-SHC_36907406S_44.37x44.37x9.75mm"
+    (property "Footprint" "EMI_Shields:Shield_Wurth_WE-SHC_36907406S_44.37x44.37x9.75mm"
       (at 0 0 0)
       (hide yes)      (effects
         (font
@@ -1424,7 +1424,7 @@
         )
       )
     )
-    (property "Footprint" "Shield_Wurth_WE-SHC_36103205S_20.4x20.4x3mm_Frame"
+    (property "Footprint" "EMI_Shields:Shield_Wurth_WE-SHC_36103205S_20.4x20.4x3mm_Frame"
       (at 0 0 0)
       (hide yes)      (effects
         (font
@@ -1601,7 +1601,7 @@
         )
       )
     )
-    (property "Footprint" "Shield_Wurth_WE-SHC_36103166S_16.5x16.5x3.6mm_Frame"
+    (property "Footprint" "EMI_Shields:Shield_Wurth_WE-SHC_36103166S_16.5x16.5x3.6mm_Frame"
       (at 0 0 0)
       (hide yes)      (effects
         (font

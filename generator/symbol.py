@@ -105,6 +105,7 @@ def generate_symbol_library(parts: list[dict[str, Any]], path: Path) -> None:
             continue
 
         fp = footprint_name(part) or ""
+        fp_id = C.footprint_lib_id(fp)  # EMI_Shields:<name> (KiCad LIB_ID)
         sym = f"Shield_{vendor}_{mpn}"
         chunks.append(f'  (symbol "{sym}"')
         chunks.append("    (exclude_from_sim no)")
@@ -112,7 +113,7 @@ def generate_symbol_library(parts: list[dict[str, Any]], path: Path) -> None:
         chunks.append("    (on_board yes)")
         chunks.append(_prop("Reference", "SH", 0, 5.08))
         chunks.append(_prop("Value", sym, 0, -6.35))
-        chunks.append(_prop("Footprint", fp, 0, 0, hide=True))
+        chunks.append(_prop("Footprint", fp_id, 0, 0, hide=True))
         chunks.append(_prop("Datasheet", ds, 0, 0, hide=True))
         chunks.append(_prop("Manufacturer", vendor, 0, 0, hide=True))
         chunks.append(_prop("MPN", mpn, 0, 0, hide=True))
