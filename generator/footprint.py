@@ -101,9 +101,12 @@ def _text(layer: str, text: str, x: float, y: float, size: float = 1.0, thicknes
 
 
 def _property(name: str, value: str, hide: bool = True) -> str:
+    """KiCad 10 footprint property: at/layer/hide as sibling atoms (not inline)."""
     hide_s = "\n    (hide yes)" if hide else ""
     return (
-        f'  (property "{name}" "{value}" (at 0 0 0) (layer "F.Fab"){hide_s}\n'
+        f'  (property "{name}" "{value}"\n'
+        f"    (at 0 0 0)\n"
+        f'    (layer "F.Fab"){hide_s}\n'
         f"    (effects (font (size 1 1) (thickness 0.15))))"
     )
 
@@ -487,15 +490,18 @@ def generate_footprint(part: dict[str, Any], all_parts: list[dict[str, Any]] | N
     else:
         lines.append('  (descr "EMI/RF shield can")')
     lines.append(f'  (tags "{keywords}")')
-    lines.append("  (attr smd)")
 
-    # Reference / value (KiCad 8+ property form; loads in KiCad 9/10)
+    # Reference / value first (KiCad 10 expects properties before attr)
     lines.append(
-        f'  (property "Reference" "REF**" (at 0 {_fmt(c_min_y - 1.0)} 0) (layer "F.SilkS")\n'
+        f'  (property "Reference" "REF**"\n'
+        f"    (at 0 {_fmt(c_min_y - 1.0)} 0)\n"
+        f'    (layer "F.SilkS")\n'
         f"    (effects (font (size 1 1) (thickness 0.15))))"
     )
     lines.append(
-        f'  (property "Value" "{name}" (at 0 {_fmt(c_max_y + 1.0)} 0) (layer "F.Fab")\n'
+        f'  (property "Value" "{name}"\n'
+        f"    (at 0 {_fmt(c_max_y + 1.0)} 0)\n"
+        f'    (layer "F.Fab")\n'
         f"    (effects (font (size 1 1) (thickness 0.15))))"
     )
 
@@ -512,6 +518,9 @@ def generate_footprint(part: dict[str, Any], all_parts: list[dict[str, Any]] | N
     if part.get("land_pattern") == "derived" or part.get("clip_rule"):
         lines.append(_property("Land_Pattern", "derived"))
         lines.append(_property("Clip_Rule", str(part.get("clip_rule", "derived_v1"))))
+
+    lines.append("  (attr smd)")
+    lines.append("  (duplicate_pad_numbers_are_jumpers no)")
 
     # Pads (all number 1). Tuple forms:
     #   (x,y,sx,sy) | (x,y,sx,sy,rot_deg) | (x,y,sx,sy,"rect")
@@ -564,12 +573,40 @@ def generate_footprint(part: dict[str, Any], all_parts: list[dict[str, Any]] | N
     models = model_basenames(part)
     lines.append(_model_entries(part, models))
 
+    lines.append("  (embedded_fonts no)")
     lines.append(")")
     return f"{name}.kicad_mod", "\n".join(lines) + "\n"
 
 
 def _fmt(v: float) -> str:
     return f"{v:.4f}"
+
+
+def _canonicalize_pretty_dir(pretty_dir: Path) -> None:
+    """Rewrite .kicad_mod files via pcbnew so Footprint Editor displays them.
+
+    Hand-written sexpr can load/plot via API but leave the GUI viewer blank
+    on KiCad 10 unless saved in native form (uuids, property/attr order, etc.).
+    """
+    try:
+        import pcbnew
+    except ImportError:
+        # Fallback: kicad-cli fp upgrade expands to the same native form
+        import subprocess
+
+        subprocess.run(
+            ["kicad-cli", "fp", "upgrade", "--force", str(pretty_dir)],
+            check=False,
+            capture_output=True,
+        )
+        return
+
+    io = pcbnew.PCB_IO_KICAD_SEXPR()
+    for mod in sorted(pretty_dir.glob("*.kicad_mod")):
+        fp = pcbnew.FootprintLoad(str(pretty_dir), mod.stem)
+        if fp is None:
+            continue
+        io.FootprintSave(str(pretty_dir), fp)
 
 
 def write_footprints(parts: list[dict[str, Any]], pretty_dir: Path) -> list[dict[str, Any]]:
@@ -617,4 +654,6 @@ def write_footprints(parts: list[dict[str, Any]], pretty_dir: Path) -> list[dict
                 "type": part.get("type"),
             }
         )
+    if metas:
+        _canonicalize_pretty_dir(pretty_dir)
     return metas
