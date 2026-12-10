@@ -1,0 +1,315 @@
+(footprint "Shield_Masach_MS_MS501-10S_50.1x33.9x5.3mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "EMI/RF shield can")
+	(tags "shield can EMI RF Masach")
+	(property "Reference" "REF**"
+		(at 0 -18.2 0)
+		(layer "F.SilkS")
+		(uuid "26a621e9-a9ca-449d-ab2e-11284ae36aa9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Shield_Masach_MS_MS501-10S_50.1x33.9x5.3mm"
+		(at 0 18.2 0)
+		(layer "F.Fab")
+		(uuid "16ee5e00-6bca-4e61-a489-efce02be6e2c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.masach.com/media/catalog/product/file/MS501-10.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5d5537fb-85bb-4f89-bb7d-d320c8b6b904")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Masach MS501-10S EMI shield"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "262cbe22-0dc5-48f3-a1eb-cefba1e76e56")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Masach"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "da5fe5c2-a9bc-489c-af6f-1484b9981a64")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "MS501-10S"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "15427208-81c4-42bf-9efb-ff43bc764887")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Height" "5.3mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b218271c-0c24-4ffb-9e85-aa7500047510")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Keywords" "shield can EMI RF Masach"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "46b30915-0b09-4d50-b1bc-26180f18ee67")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -25.25 -17.15)
+		(end 25.25 -17.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0ffc16d1-04d7-432d-851b-e582620d7d61")
+	)
+	(fp_line
+		(start -25.25 17.15)
+		(end -25.25 -17.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1ae5c054-980f-43aa-a88f-11971d1af241")
+	)
+	(fp_line
+		(start 25.25 -17.15)
+		(end 25.25 17.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b3c66137-08e2-48a9-b244-23903aa1ec05")
+	)
+	(fp_line
+		(start 25.25 17.15)
+		(end -25.25 17.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bb6039fb-77d7-4770-a54d-56107dc4ace5")
+	)
+	(fp_line
+		(start -24.75 -16.65)
+		(end 24.75 -16.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "056724fe-af64-4ef8-a184-48a5493eeae1")
+	)
+	(fp_line
+		(start -24.75 16.65)
+		(end -24.75 -16.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "c4ac417b-e08b-4daa-b853-ee863b8adcb8")
+	)
+	(fp_line
+		(start 24.75 -16.65)
+		(end 24.75 16.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "16fecc0b-155e-4bb3-a201-677e47fe6e26")
+	)
+	(fp_line
+		(start 24.75 16.65)
+		(end -24.75 16.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "ddb97818-d074-49ef-99ba-b831f27203fe")
+	)
+	(fp_line
+		(start -25.3 -17.2)
+		(end 25.3 -17.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "199f833d-30c1-4852-bc65-cc662fdb9d39")
+	)
+	(fp_line
+		(start -25.3 17.2)
+		(end -25.3 -17.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fa444085-5808-43cf-860d-0d088717b716")
+	)
+	(fp_line
+		(start 25.3 -17.2)
+		(end 25.3 17.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "68d7ef6f-ecea-4cb2-9576-3db036a1d3e2")
+	)
+	(fp_line
+		(start 25.3 17.2)
+		(end -25.3 17.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6854c649-15d6-4813-8619-9330a2955599")
+	)
+	(fp_line
+		(start -25.05 -16.95)
+		(end 25.05 -16.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "833a4aa7-0ade-497d-9ec6-a9b9ef03fbde")
+	)
+	(fp_line
+		(start -25.05 16.95)
+		(end -25.05 -16.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eacbf5df-e5ce-4666-a435-8e03a9c053b4")
+	)
+	(fp_line
+		(start 25.05 -16.95)
+		(end 25.05 16.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fd39dab6-fce5-49bc-ac06-0a22614f25f6")
+	)
+	(fp_line
+		(start 25.05 16.95)
+		(end -25.05 16.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "71280fe6-fefe-4d70-a1db-444cd917d383")
+	)
+	(fp_text user "inner H clear ~5.00mm"
+		(at 0 0 0)
+		(layer "Cmts.User")
+		(uuid "b1f9db1a-f9a1-48db-872f-463695e6e81e")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.08)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -24.15 0)
+		(size 1.5 33.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "2c57d7ca-921f-4fbf-8648-a99e399036d0")
+	)
+	(pad "1" smd roundrect
+		(at 0 -16.05)
+		(size 49.8 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "871f546d-9099-4834-b18e-96926514bbe9")
+	)
+	(pad "1" smd roundrect
+		(at 0 16.05)
+		(size 49.8 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "8f02c184-fbf4-44bc-b3d3-ce91d1993839")
+	)
+	(pad "1" smd roundrect
+		(at 24.15 0)
+		(size 1.5 33.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "14887c0c-ba80-4eea-9d9d-6437c70d06ab")
+	)
+	(embedded_fonts no)
+	(model "${EMI_SHIELDS_3D}/emi-shields.3dshapes/Masach_MS501-10S.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

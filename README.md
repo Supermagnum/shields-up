@@ -1,6 +1,6 @@
 # EMI / RF shield can library (KiCad 8 / 9 / 10)
 
-Footprints, symbols, and 3D models for board-level EMI/RF shields from Würth Elektronik (WE-SHC), Harwin (clips + cans), and Laird (BMI-S). Dimensions come from manufacturer drawings in `data/*.yaml`. Generated outputs live in this repo so you can install without running the generator.
+Footprints, symbols, and 3D models for board-level EMI/RF shields from Würth Elektronik (WE-SHC), Harwin (clips + cans), Laird (BMI-S), and Masach Tech (drawn-seamless). Dimensions come from manufacturer drawings in `data/*.yaml`. Generated outputs live in this repo so you can install without running the generator.
 
 Measurement report (pcbnew + STEP/WRL, no generator imports): [`tests/measurement_report.md`](tests/measurement_report.md).
 
@@ -25,6 +25,12 @@ Measurement report (pcbnew + STEP/WRL, no generator imports): [`tests/measuremen
 | Würth | 36003200S | 20.9×20.9×3.2 | cover | [PDF](https://www.we-online.com/components/products/datasheet/36003200S.pdf) |
 | Würth | 36103166S | 16.5×16.5×3.6 | frame | [PDF](https://www.we-online.com/components/products/datasheet/36103166S.pdf) |
 | Würth | 36003160S | 16.96×16.96×2.0 | cover | [PDF](https://www.we-online.com/components/products/datasheet/36003160S.pdf) |
+| Masach | MS110-10S | 11.0×11.0×2.8 | one_piece | [PDF](https://www.masach.com/media/catalog/product/file/MS110-10.pdf) |
+| Masach | MS209-30S | 20.9×14.0×2.2 | one_piece | [PDF](https://www.masach.com/media/catalog/product/file/MS209-30.pdf) |
+| Masach | MS209-30F | 20.9×14.0×2.2 | frame | [PDF](https://www.masach.com/media/catalog/product/file/MS209-30.pdf) |
+| Masach | MS209-30C | 21.3×14.4×2.2 | cover | [PDF](https://www.masach.com/media/catalog/product/file/MS209-30.pdf) |
+| Masach | MS300-10S | 30.0×24.4×3.5 | one_piece | [PDF](https://api.masach.com/media/catalog/product/file/MS300-10.pdf) |
+| Masach | MS501-10S | 50.1×33.9×5.3 | one_piece | [PDF](https://www.masach.com/media/catalog/product/file/MS501-10.pdf) |
 
 ### Skipped
 

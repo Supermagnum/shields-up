@@ -125,6 +125,32 @@ def _model_entries(part: dict[str, Any], names: list[str]) -> str:
     return "\n".join(blocks)
 
 
+def _continuous_ring_pads(part: dict[str, Any]) -> list[tuple[float, float, float, float]]:
+    """Continuous picture-frame land (Masach PRINT-FOOT).
+
+    Datasheet gives land *outer* L×W (often slightly inside the can outer) and
+    a recommended radial pad width (typically 1.5 mm). Four overlapping side
+    pads form a closed ring; all numbered 1.
+    """
+    pads = part.get("pads") or {}
+    ol = float(part["outer_l"])
+    ow = float(part["outer_w"])
+    pw = float(pads["pad_width"])
+    ext_l = float(pads.get("outer_extent_l") or pads.get("outer_extent") or ol)
+    ext_w = float(pads.get("outer_extent_w") or pads.get("outer_extent") or ow)
+    half_l = ext_l / 2.0
+    half_w = ext_w / 2.0
+    pad_c_y = half_w - pw / 2.0
+    pad_c_x = half_l - pw / 2.0
+    # Full-side pads (corners overlap — same net/number)
+    return [
+        (0.0, -pad_c_y, ext_l, pw),  # top
+        (0.0, +pad_c_y, ext_l, pw),  # bottom
+        (-pad_c_x, 0.0, pw, ext_w),  # left
+        (+pad_c_x, 0.0, pw, ext_w),  # right
+    ]
+
+
 def _segmented_ring_pads(part: dict[str, Any]) -> list[tuple[float, float, float, float]]:
     """Return list of (x, y, size_x, size_y) for perimeter segmented pads."""
     pads = part.get("pads") or {}
@@ -450,6 +476,8 @@ def generate_footprint(part: dict[str, Any], all_parts: list[dict[str, Any]] | N
         elif part.get("pad_style") == "laird_drawing" or part.get("vendor") == "Laird":
             # Pads from Laird PDF callouts only (not KiCad RF_Shielding)
             pads_rect = _laird_pads(part)
+        elif part.get("pad_style") in ("continuous_ring", "masach_printfoot"):
+            pads_rect = _continuous_ring_pads(part)
         elif part.get("pad_style") == "pitch_ring" or pads_data.get("pitch"):
             pads_rect = _pitch_ring_pads(part)
         else:
@@ -631,6 +659,8 @@ def write_footprints(parts: list[dict[str, Any]], pretty_dir: Path) -> list[dict
             pads = [tuple(c) for c in part["pads"]["coords"]]
         elif part.get("pad_style") == "laird_drawing" or part.get("vendor") == "Laird":
             pads = _laird_pads(part)
+        elif part.get("pad_style") in ("continuous_ring", "masach_printfoot"):
+            pads = _continuous_ring_pads(part)
         elif part.get("pad_style") == "pitch_ring" or (part.get("pads") or {}).get("pitch"):
             pads = _pitch_ring_pads(part)
         else:

@@ -1200,6 +1200,591 @@
         (number "1" (effects (font (size 1.27 1.27)))))
     )
   )
+  (symbol "Shield_Masach_MS110-10S"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "SH"
+      (at 0 5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "Shield_Masach_MS110-10S"
+      (at 0 -6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Shield_Masach_MS_MS110-10S_11x11x2.8mm"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Datasheet" "https://www.masach.com/media/catalog/product/file/MS110-10.pdf"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Manufacturer" "Masach"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "MPN" "MS110-10S"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Description" "Masach MS110-10S EMI shield"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Height" "2.8mm"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "ki_keywords" "shield can EMI RF"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "ki_fp_filters" "Shield_*"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (symbol "Shield_Masach_MS110-10S_0_1"
+      (rectangle (start -3.81 3.81) (end 3.81 -2.54)
+        (stroke (width 0.254) (type solid)) (fill (type background)))
+      (rectangle (start -2.54 2.54) (end 2.54 -1.27)
+        (stroke (width 0.1) (type solid)) (fill (type none)))
+      (polyline
+        (pts (xy -1.27 1.27) (xy 1.27 1.27))
+        (stroke (width 0.1) (type solid)) (fill (type none)))
+      (polyline
+        (pts (xy 0 1.27) (xy 0 -0.635))
+        (stroke (width 0.1) (type solid)) (fill (type none)))
+    )
+    (symbol "Shield_Masach_MS110-10S_1_1"
+      (pin passive line (at 0 -5.08 90) (length 2.54)
+        (name "GND" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27)))))
+    )
+  )
+  (symbol "Shield_Masach_MS209-30S"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "SH"
+      (at 0 5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "Shield_Masach_MS209-30S"
+      (at 0 -6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Shield_Masach_MS_MS209-30S_20.9x14x2.2mm"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Datasheet" "https://www.masach.com/media/catalog/product/file/MS209-30.pdf"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Manufacturer" "Masach"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "MPN" "MS209-30S"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Description" "Masach MS209-30S EMI shield"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Height" "2.2mm"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "ki_keywords" "shield can EMI RF"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "ki_fp_filters" "Shield_*"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (symbol "Shield_Masach_MS209-30S_0_1"
+      (rectangle (start -3.81 3.81) (end 3.81 -2.54)
+        (stroke (width 0.254) (type solid)) (fill (type background)))
+      (rectangle (start -2.54 2.54) (end 2.54 -1.27)
+        (stroke (width 0.1) (type solid)) (fill (type none)))
+      (polyline
+        (pts (xy -1.27 1.27) (xy 1.27 1.27))
+        (stroke (width 0.1) (type solid)) (fill (type none)))
+      (polyline
+        (pts (xy 0 1.27) (xy 0 -0.635))
+        (stroke (width 0.1) (type solid)) (fill (type none)))
+    )
+    (symbol "Shield_Masach_MS209-30S_1_1"
+      (pin passive line (at 0 -5.08 90) (length 2.54)
+        (name "GND" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27)))))
+    )
+  )
+  (symbol "Shield_Masach_MS300-10S"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "SH"
+      (at 0 5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "Shield_Masach_MS300-10S"
+      (at 0 -6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Shield_Masach_MS_MS300-10S_30x24.4x3.5mm"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Datasheet" "https://api.masach.com/media/catalog/product/file/MS300-10.pdf"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Manufacturer" "Masach"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "MPN" "MS300-10S"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Description" "Masach MS300-10S EMI shield"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Height" "3.5mm"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "ki_keywords" "shield can EMI RF"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "ki_fp_filters" "Shield_*"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (symbol "Shield_Masach_MS300-10S_0_1"
+      (rectangle (start -3.81 3.81) (end 3.81 -2.54)
+        (stroke (width 0.254) (type solid)) (fill (type background)))
+      (rectangle (start -2.54 2.54) (end 2.54 -1.27)
+        (stroke (width 0.1) (type solid)) (fill (type none)))
+      (polyline
+        (pts (xy -1.27 1.27) (xy 1.27 1.27))
+        (stroke (width 0.1) (type solid)) (fill (type none)))
+      (polyline
+        (pts (xy 0 1.27) (xy 0 -0.635))
+        (stroke (width 0.1) (type solid)) (fill (type none)))
+    )
+    (symbol "Shield_Masach_MS300-10S_1_1"
+      (pin passive line (at 0 -5.08 90) (length 2.54)
+        (name "GND" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27)))))
+    )
+  )
+  (symbol "Shield_Masach_MS501-10S"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "SH"
+      (at 0 5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "Shield_Masach_MS501-10S"
+      (at 0 -6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Shield_Masach_MS_MS501-10S_50.1x33.9x5.3mm"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Datasheet" "https://www.masach.com/media/catalog/product/file/MS501-10.pdf"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Manufacturer" "Masach"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "MPN" "MS501-10S"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Description" "Masach MS501-10S EMI shield"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Height" "5.3mm"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "ki_keywords" "shield can EMI RF"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "ki_fp_filters" "Shield_*"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (symbol "Shield_Masach_MS501-10S_0_1"
+      (rectangle (start -3.81 3.81) (end 3.81 -2.54)
+        (stroke (width 0.254) (type solid)) (fill (type background)))
+      (rectangle (start -2.54 2.54) (end 2.54 -1.27)
+        (stroke (width 0.1) (type solid)) (fill (type none)))
+      (polyline
+        (pts (xy -1.27 1.27) (xy 1.27 1.27))
+        (stroke (width 0.1) (type solid)) (fill (type none)))
+      (polyline
+        (pts (xy 0 1.27) (xy 0 -0.635))
+        (stroke (width 0.1) (type solid)) (fill (type none)))
+    )
+    (symbol "Shield_Masach_MS501-10S_1_1"
+      (pin passive line (at 0 -5.08 90) (length 2.54)
+        (name "GND" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27)))))
+    )
+  )
+  (symbol "Shield_Masach_MS209-30F"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "SH"
+      (at 0 5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "Shield_Masach_MS209-30F"
+      (at 0 -6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" "Shield_Masach_MS_MS209-30F_20.9x14x2.2mm_Frame"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Datasheet" "https://www.masach.com/media/catalog/product/file/MS209-30.pdf"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Manufacturer" "Masach"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "MPN" "MS209-30F"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Cover_MPN" "MS209-30C"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Description" "Masach MS209-30F EMI shield"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Height" "2.2mm"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "ki_keywords" "shield can EMI RF"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "ki_fp_filters" "Shield_*"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (symbol "Shield_Masach_MS209-30F_0_1"
+      (rectangle (start -3.81 3.81) (end 3.81 -2.54)
+        (stroke (width 0.254) (type solid)) (fill (type background)))
+      (rectangle (start -2.54 2.54) (end 2.54 -1.27)
+        (stroke (width 0.1) (type solid)) (fill (type none)))
+      (polyline
+        (pts (xy -1.27 1.27) (xy 1.27 1.27))
+        (stroke (width 0.1) (type solid)) (fill (type none)))
+      (polyline
+        (pts (xy 0 1.27) (xy 0 -0.635))
+        (stroke (width 0.1) (type solid)) (fill (type none)))
+    )
+    (symbol "Shield_Masach_MS209-30F_1_1"
+      (pin passive line (at 0 -5.08 90) (length 2.54)
+        (name "GND" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27)))))
+    )
+  )
+  (symbol "Shield_Cover_Masach_MS209-30C"
+    (exclude_from_sim yes)
+    (in_bom yes)
+    (on_board no)
+    (property "Reference" "SHC"
+      (at 0 3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Value" "Shield_Cover_Masach_MS209-30C"
+      (at 0 -3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Footprint" ""
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Datasheet" "https://www.masach.com/media/catalog/product/file/MS209-30.pdf"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Manufacturer" "Masach"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "MPN" "MS209-30C"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (property "Description" "EMI shield cover (BOM only)"
+      (at 0 0 0)
+      (hide yes)      (effects
+        (font
+          (size 1.27 1.27)
+        )
+      )
+    )
+    (symbol "Shield_Cover_Masach_MS209-30C_0_1"
+      (rectangle (start -3.81 2.54) (end 3.81 -2.54)
+        (stroke (width 0.254) (type solid)) (fill (type background)))
+      (text "COVER" (at 0 0 0)
+        (effects (font (size 1.0 1.0))))
+    )
+  )
   (symbol "Shield_Wurth_36903205S"
     (exclude_from_sim no)
     (in_bom yes)

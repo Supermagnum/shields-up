@@ -1,6 +1,6 @@
 {
   "env": {
-    "timestamp": "2026-12-09T02:39:31.137953+00:00",
+    "timestamp": "2026-12-10T04:30:16.532585+00:00",
     "kicad_cli": "10.0.8",
     "cadquery": "2.8.0",
     "kicad_library_utils": "not found at /tmp/kicad-library-utils"
@@ -17,6 +17,12 @@
     "BMI-S-103",
     "BMI-S-104",
     "BMI-S-107",
+    "MS110-10S",
+    "MS209-30S",
+    "MS300-10S",
+    "MS501-10S",
+    "MS209-30F",
+    "MS209-30C",
     "36903205S",
     "36907406S",
     "36103205S",
@@ -272,6 +278,117 @@
         "Laird_BMI-S-107"
       ],
       "type": "one_piece"
+    },
+    {
+      "mpn": "MS110-10S",
+      "footprint": "Shield_Masach_MS_MS110-10S_11x11x2.8mm",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Masach_MS_MS110-10S_11x11x2.8mm.kicad_mod",
+      "outer_l": 11.0,
+      "outer_w": 11.0,
+      "height": 2.8,
+      "pad_extents": [
+        -5.35,
+        -5.35,
+        5.35,
+        5.35
+      ],
+      "pad_source": "masach_printfoot",
+      "pad_width_derived": false,
+      "source_page": 3,
+      "source_url": "https://www.masach.com/media/catalog/product/file/MS110-10.pdf",
+      "models": [
+        "Masach_MS110-10S"
+      ],
+      "type": "one_piece"
+    },
+    {
+      "mpn": "MS209-30S",
+      "footprint": "Shield_Masach_MS_MS209-30S_20.9x14x2.2mm",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Masach_MS_MS209-30S_20.9x14x2.2mm.kicad_mod",
+      "outer_l": 20.9,
+      "outer_w": 14.0,
+      "height": 2.2,
+      "pad_extents": [
+        -10.3,
+        -6.85,
+        10.3,
+        6.85
+      ],
+      "pad_source": "masach_printfoot",
+      "pad_width_derived": false,
+      "source_page": 3,
+      "source_url": "https://www.masach.com/media/catalog/product/file/MS209-30.pdf",
+      "models": [
+        "Masach_MS209-30S"
+      ],
+      "type": "one_piece"
+    },
+    {
+      "mpn": "MS300-10S",
+      "footprint": "Shield_Masach_MS_MS300-10S_30x24.4x3.5mm",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Masach_MS_MS300-10S_30x24.4x3.5mm.kicad_mod",
+      "outer_l": 30.0,
+      "outer_w": 24.4,
+      "height": 3.5,
+      "pad_extents": [
+        -14.85,
+        -12.05,
+        14.85,
+        12.05
+      ],
+      "pad_source": "masach_printfoot",
+      "pad_width_derived": false,
+      "source_page": 3,
+      "source_url": "https://api.masach.com/media/catalog/product/file/MS300-10.pdf",
+      "models": [
+        "Masach_MS300-10S"
+      ],
+      "type": "one_piece"
+    },
+    {
+      "mpn": "MS501-10S",
+      "footprint": "Shield_Masach_MS_MS501-10S_50.1x33.9x5.3mm",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Masach_MS_MS501-10S_50.1x33.9x5.3mm.kicad_mod",
+      "outer_l": 50.1,
+      "outer_w": 33.9,
+      "height": 5.3,
+      "pad_extents": [
+        -24.9,
+        -16.8,
+        24.9,
+        16.8
+      ],
+      "pad_source": "masach_printfoot",
+      "pad_width_derived": false,
+      "source_page": 3,
+      "source_url": "https://www.masach.com/media/catalog/product/file/MS501-10.pdf",
+      "models": [
+        "Masach_MS501-10S"
+      ],
+      "type": "one_piece"
+    },
+    {
+      "mpn": "MS209-30F",
+      "footprint": "Shield_Masach_MS_MS209-30F_20.9x14x2.2mm_Frame",
+      "file": "/mnt/2e9a1e9f-2097-408c-ab9a-a01b32f11d28/github-projects/shields-up/emi-shields.pretty/Shield_Masach_MS_MS209-30F_20.9x14x2.2mm_Frame.kicad_mod",
+      "outer_l": 20.9,
+      "outer_w": 14.0,
+      "height": 2.2,
+      "pad_extents": [
+        -10.3,
+        -6.85,
+        10.3,
+        6.85
+      ],
+      "pad_source": "masach_printfoot",
+      "pad_width_derived": false,
+      "source_page": 2,
+      "source_url": "https://www.masach.com/media/catalog/product/file/MS209-30.pdf",
+      "models": [
+        "Masach_MS209-30F_frame",
+        "Masach_MS209-30C_cover"
+      ],
+      "type": "frame"
     },
     {
       "mpn": "36903205S",
@@ -601,6 +718,134 @@
         "dx": 44.37,
         "dy": 44.37,
         "dz": 9.75,
+        "cx": 0.0,
+        "cy": 0.0
+      }
+    },
+    {
+      "mpn": "MS110-10S",
+      "type": "one_piece",
+      "models": [
+        "Masach_MS110-10S"
+      ],
+      "bb": {
+        "xmin": -5.5,
+        "xmax": 5.5,
+        "ymin": -5.5,
+        "ymax": 5.5,
+        "zmin": 0.0,
+        "zmax": 2.8,
+        "dx": 11.0,
+        "dy": 11.0,
+        "dz": 2.8,
+        "cx": 0.0,
+        "cy": 0.0
+      }
+    },
+    {
+      "mpn": "MS209-30S",
+      "type": "one_piece",
+      "models": [
+        "Masach_MS209-30S"
+      ],
+      "bb": {
+        "xmin": -10.45,
+        "xmax": 10.45,
+        "ymin": -7.0,
+        "ymax": 7.0,
+        "zmin": 0.0,
+        "zmax": 2.2,
+        "dx": 20.9,
+        "dy": 14.0,
+        "dz": 2.2,
+        "cx": 0.0,
+        "cy": 0.0
+      }
+    },
+    {
+      "mpn": "MS300-10S",
+      "type": "one_piece",
+      "models": [
+        "Masach_MS300-10S"
+      ],
+      "bb": {
+        "xmin": -15.0,
+        "xmax": 15.0,
+        "ymin": -12.2,
+        "ymax": 12.2,
+        "zmin": 0.0,
+        "zmax": 3.5,
+        "dx": 30.0,
+        "dy": 24.4,
+        "dz": 3.5,
+        "cx": 0.0,
+        "cy": 0.0
+      }
+    },
+    {
+      "mpn": "MS501-10S",
+      "type": "one_piece",
+      "models": [
+        "Masach_MS501-10S"
+      ],
+      "bb": {
+        "xmin": -25.05,
+        "xmax": 25.05,
+        "ymin": -16.95,
+        "ymax": 16.95,
+        "zmin": 0.0,
+        "zmax": 5.3,
+        "dx": 50.1,
+        "dy": 33.9,
+        "dz": 5.3,
+        "cx": 0.0,
+        "cy": 0.0
+      }
+    },
+    {
+      "mpn": "MS209-30F",
+      "type": "frame",
+      "models": [
+        "Masach_MS209-30F_frame",
+        "Masach_MS209-30C_cover"
+      ],
+      "bb": {
+        "xmin": -10.45,
+        "xmax": 10.45,
+        "ymin": -7.0,
+        "ymax": 7.0,
+        "zmin": 0.0,
+        "zmax": 2.2,
+        "dx": 20.9,
+        "dy": 14.0,
+        "dz": 2.2,
+        "cx": 0.0,
+        "cy": 0.0
+      },
+      "cover": {
+        "mpn": "MS209-30C",
+        "z_offset": 0.0,
+        "bb_height": 2.2,
+        "combined_height": 2.2,
+        "height_assembled": 2.2
+      }
+    },
+    {
+      "mpn": "MS209-30C",
+      "type": "cover",
+      "models": [
+        "Masach_MS209-30C_cover"
+      ],
+      "bb": {
+        "xmin": -10.65,
+        "xmax": 10.65,
+        "ymin": -7.2,
+        "ymax": 7.2,
+        "zmin": 0.0,
+        "zmax": 2.2,
+        "dx": 21.3,
+        "dy": 14.4,
+        "dz": 2.2,
         "cx": 0.0,
         "cy": 0.0
       }

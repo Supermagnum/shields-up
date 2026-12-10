@@ -1,0 +1,247 @@
+# Masach Tech drawn-seamless EMI/RF shields — batch 2
+# Outer L/W/H and PRINT-FOOT land from datasheets/masach/*.pdf only.
+# PRINT-FOOT: continuous ring; land outer L×W (inset from can outer) + 1.5 mm recommended pad width.
+# Naming: catalog MS###-##S / F / C; drawing codes S/F/C###-##MS (tin-steel).
+# Lifecycle: product pages present and orderable on masach.com (checked 2026-12-10).
+
+schema_version: 1
+vendor: Masach
+series_default: MS
+kicad_3d_env: EMI_SHIELDS_3D
+
+parts:
+  # -------------------------------------------------------------------------
+  # One-piece
+  # -------------------------------------------------------------------------
+  - mpn: "MS110-10S"
+    vendor: Masach
+    series: MS
+    type: one_piece
+    lifecycle: active
+    lifecycle_source:
+      url: "https://www.masach.com/rf-shield-ms110-10s-emi-shield-can.html"
+      note: "Product page listed; RoHS; orderable. Checked 2026-12-10."
+    mates_with: []
+    outer_l: 11.0
+    outer_w: 11.0
+    height: 2.8
+    height_assembled: null
+    wall_t: 0.3
+    corner: radius
+    corner_r: 1.35
+    pad_style: continuous_ring
+    land_pattern: datasheet
+    vent_holes: false
+    pads:
+      source: masach_printfoot
+      # datasheets/masach/MS110-10.pdf S110-10MS FOOT-PRINT 1:1
+      outer_extent_l: 10.7
+      outer_extent_w: 10.7
+      pad_width: 1.5
+    source:
+      url: "https://www.masach.com/media/catalog/product/file/MS110-10.pdf"
+      local: "datasheets/masach/MS110-10.pdf"
+      page: 3
+      drawing: "S110-10MS"
+      values:
+        outer_l: {page: 3, quote: "11.0"}
+        outer_w: {page: 3, quote: "11.0"}
+        height: {page: 3, quote: "2.8"}
+        wall_t: {page: 3, quote: "0.3=t"}
+        land_pattern: {page: 3, quote: "FOOT-PRINT 1:1; land outer 10.7×10.7; 1.5 Recommended; R1.35"}
+
+  - mpn: "MS209-30S"
+    vendor: Masach
+    series: MS
+    type: one_piece
+    lifecycle: active
+    lifecycle_source:
+      url: "https://www.masach.com/media/catalog/product/file/MS209-30.pdf"
+      note: "PRINT-FOOT drawing published; tin-steel S209-30MS. Checked 2026-12-10."
+    mates_with: []
+    # Same outer envelope as frame MS209-30F — independently on S vs F sheets of this PDF
+    envelope_peers: ["MS209-30F"]
+    envelope_peers_note: "Verified independently on datasheets/masach/MS209-30.pdf pages 2–3"
+    outer_l: 20.9
+    outer_w: 14.0
+    height: 2.2
+    height_assembled: null
+    wall_t: 0.3
+    corner: radius
+    corner_r: 1.5
+    pad_style: continuous_ring
+    land_pattern: datasheet
+    vent_holes: false
+    pads:
+      source: masach_printfoot
+      # datasheets/masach/MS209-30.pdf S209-30MS FOOT-PRINT 1:1
+      outer_extent_l: 20.6
+      outer_extent_w: 13.7
+      pad_width: 1.5
+    source:
+      url: "https://www.masach.com/media/catalog/product/file/MS209-30.pdf"
+      local: "datasheets/masach/MS209-30.pdf"
+      page: 3
+      drawing: "S209-30MS"
+      values:
+        outer_l: {page: 3, quote: "20.9"}
+        outer_w: {page: 3, quote: "14.0"}
+        height: {page: 3, quote: "2.2"}
+        wall_t: {page: 3, quote: "0.3=t"}
+        land_pattern: {page: 3, quote: "FOOT-PRINT 1:1; land outer 20.6×13.7; 1.5 Recommended; R1.5"}
+
+  - mpn: "MS300-10S"
+    vendor: Masach
+    series: MS
+    type: one_piece
+    lifecycle: active
+    lifecycle_source:
+      url: "https://api.masach.com/media/catalog/product/file/MS300-10.pdf"
+      note: "PRINT-FOOT drawing published; tin-steel S300-10MS. Checked 2026-12-10."
+    mates_with: []
+    outer_l: 30.0
+    outer_w: 24.4
+    height: 3.5
+    height_assembled: null
+    wall_t: 0.3
+    corner: radius
+    corner_r: 1.35
+    pad_style: continuous_ring
+    land_pattern: datasheet
+    vent_holes: false
+    pads:
+      source: masach_printfoot
+      # datasheets/masach/MS300-10.pdf S300-10MS FOOT-PRINT 1:1
+      outer_extent_l: 29.7
+      outer_extent_w: 24.1
+      pad_width: 1.5
+    source:
+      url: "https://api.masach.com/media/catalog/product/file/MS300-10.pdf"
+      local: "datasheets/masach/MS300-10.pdf"
+      page: 3
+      drawing: "S300-10MS"
+      values:
+        outer_l: {page: 3, quote: "30.0"}
+        outer_w: {page: 3, quote: "24.4"}
+        height: {page: 3, quote: "3.5"}
+        wall_t: {page: 3, quote: "0.3=t"}
+        land_pattern: {page: 3, quote: "FOOT-PRINT 1:1; land outer 29.7×24.1; 1.5 Recommended; R1.35"}
+
+  - mpn: "MS501-10S"
+    vendor: Masach
+    series: MS
+    type: one_piece
+    lifecycle: active
+    lifecycle_source:
+      url: "https://www.masach.com/rf-shield-ms501-10s-emi-shield-can.html"
+      note: "Product page listed; RoHS; orderable. Checked 2026-12-10."
+    mates_with: []
+    outer_l: 50.1
+    outer_w: 33.9
+    height: 5.3
+    height_assembled: null
+    wall_t: 0.3
+    corner: radius
+    corner_r: 1.3
+    pad_style: continuous_ring
+    land_pattern: datasheet
+    vent_holes: false
+    pads:
+      source: masach_printfoot
+      # datasheets/masach/MS501-10.pdf S501-10MS FOOT-PRINT 1:1
+      outer_extent_l: 49.8
+      outer_extent_w: 33.6
+      pad_width: 1.5
+    source:
+      url: "https://www.masach.com/media/catalog/product/file/MS501-10.pdf"
+      local: "datasheets/masach/MS501-10.pdf"
+      page: 3
+      drawing: "S501-10MS"
+      values:
+        outer_l: {page: 3, quote: "50.1"}
+        outer_w: {page: 3, quote: "33.9"}
+        height: {page: 3, quote: "5.3"}
+        wall_t: {page: 3, quote: "0.3=t"}
+        land_pattern: {page: 3, quote: "FOOT-PRINT 1:1; land outer 49.8×33.6; 1.5 Recommended; R1.3"}
+
+  # -------------------------------------------------------------------------
+  # MS209-30 two-piece (frame + cover). Cover has no footprint.
+  # -------------------------------------------------------------------------
+  - mpn: "MS209-30F"
+    vendor: Masach
+    series: MS
+    type: frame
+    lifecycle: active
+    lifecycle_source:
+      url: "https://www.masach.com/media/catalog/product/file/MS209-30.pdf"
+      note: "F209-30MS on PRINT-FOOT drawing. Checked 2026-12-10."
+    mates_with: ["MS209-30C"]
+    cover_mpn: "MS209-30C"
+    envelope_peers: ["MS209-30S"]
+    envelope_peers_note: "Verified independently on datasheets/masach/MS209-30.pdf pages 2–3"
+    outer_l: 20.9
+    outer_w: 14.0
+    height: 2.2
+    height_assembled: 2.2
+    wall_t: 0.3
+    corner: radius
+    corner_r: 1.5
+    pad_style: continuous_ring
+    land_pattern: datasheet
+    vent_holes: false
+    models:
+      - role: frame
+        default_visible: true
+      - role: cover
+        mpn: "MS209-30C"
+        default_visible: true
+        z_offset: 0.0
+    pads:
+      source: masach_printfoot
+      # Same FOOT-PRINT as one-piece / frame sheet
+      outer_extent_l: 20.6
+      outer_extent_w: 13.7
+      pad_width: 1.5
+    source:
+      url: "https://www.masach.com/media/catalog/product/file/MS209-30.pdf"
+      local: "datasheets/masach/MS209-30.pdf"
+      page: 2
+      drawing: "F209-30MS"
+      values:
+        outer_l: {page: 2, quote: "20.9"}
+        outer_w: {page: 2, quote: "14.0"}
+        height: {page: 2, quote: "2.2"}
+        wall_t: {page: 2, quote: "0.3=t"}
+        land_pattern: {page: 2, quote: "FOOT-PRINT 1:1; land outer 20.6×13.7; 1.5 Recommended"}
+        cover_mpn: {page: 2, quote: "C209-30MS Ext. 21.3×14.4"}
+
+  - mpn: "MS209-30C"
+    vendor: Masach
+    series: MS
+    type: cover
+    lifecycle: active
+    lifecycle_source:
+      url: "https://www.masach.com/media/catalog/product/file/MS209-30.pdf"
+      note: "C209-30MS on PRINT-FOOT drawing. Checked 2026-12-10."
+    mates_with: ["MS209-30F"]
+    footprint: false
+    symbol: Shield_Cover_Masach_MS209-30C
+    outer_l: 21.3
+    outer_w: 14.4
+    height: 2.2
+    height_assembled: 2.2
+    wall_t: 0.2
+    corner: radius
+    pad_style: none
+    land_pattern: null
+    vent_holes: false
+    source:
+      url: "https://www.masach.com/media/catalog/product/file/MS209-30.pdf"
+      local: "datasheets/masach/MS209-30.pdf"
+      page: 2
+      drawing: "C209-30MS"
+      values:
+        outer_l: {page: 2, quote: "21.3"}
+        outer_w: {page: 2, quote: "14.4"}
+        height: {page: 2, quote: "2.2 ref"}
+        wall_t: {page: 2, quote: "0.2=t"}
